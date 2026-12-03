@@ -1,11 +1,12 @@
 import type { MetadataRoute } from 'next';
+import { places } from '@/data/nearby';
 
 const baseUrl = 'https://www.oldvenetianportchania.com';
 const locales = ['zh', 'en', 'el', 'de', 'fr'] as const;
 // Fixed date to avoid build-to-build drift
 const lastModified = new Date('2026-09-01');
 
-const paths = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings'] as const;
+const paths = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings', '/nearby', ...places.map(({ slug }) => `/nearby/${slug}`)];
 
 function languagesFor(path: string): Record<string, string> {
   const languages: Record<string, string> = { 'x-default': `${baseUrl}/en${path}` };
@@ -23,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const url = `${baseUrl}/${locale}${path}`;
       entries.push({
         url,
-        lastModified,
+        ...(path.startsWith('/nearby') ? {} : { lastModified }),
         changeFrequency: path === '' ? 'weekly' : 'monthly',
         priority: path === '' ? 1 : 0.5,
         alternates: {

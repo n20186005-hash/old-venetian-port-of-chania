@@ -20,6 +20,9 @@ import FAQSection from '@/components/FAQSection';
 import SourcesSection from '@/components/SourcesSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
+import HarbourStructuredData from '@/components/HarbourStructuredData';
+import { Link, type Locale } from '@/i18n/routing';
+import { nearbyUI } from '@/data/nearby-ui';
 
 const baseUrl = 'https://www.oldvenetianportchania.com';
 
@@ -104,8 +107,14 @@ export default async function HomePage({
         <FAQSection />
         <SourcesSection />
         <MapEmbed />
+        <section className="section-padding text-center" style={{ background: 'var(--bg-secondary)' }}>
+          <Link href="/nearby" className="font-display text-2xl font-semibold underline">
+            {nearbyUI[locale as Locale].link}
+          </Link>
+        </section>
       </main>
       <Footer />
+      <HarbourStructuredData locale={locale} title={messages.meta.title} description={messages.meta.description} />
       {faqItems.length > 0 && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       )}

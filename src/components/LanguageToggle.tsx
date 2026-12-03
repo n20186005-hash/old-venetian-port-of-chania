@@ -1,5 +1,6 @@
 'use client';
 
+import { useParams } from 'next/navigation';
 import { useLocale } from 'next-intl';
 import { usePathname, useRouter, routing, type Locale } from '@/i18n/routing';
 import { useState, useRef, useEffect, useTransition } from 'react';
@@ -16,6 +17,7 @@ export default function LanguageToggle() {
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
+  const { slug } = useParams<{ slug?: string }>();
   const [isPending, startTransition] = useTransition();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -35,7 +37,11 @@ export default function LanguageToggle() {
     if (next === locale) return;
     
     startTransition(() => {
-      router.replace(pathname, { locale: next });
+      if (pathname === '/nearby/[slug]' && slug) {
+        router.replace({ pathname, params: { slug } }, { locale: next });
+      } else if (pathname !== '/nearby/[slug]') {
+        router.replace(pathname, { locale: next });
+      }
     });
   }
 

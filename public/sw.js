@@ -1,6 +1,6 @@
 // Service Worker for Old Venetian Port of Chania
 // Cache-first strategy for same-origin GET requests.
-const CACHE_NAME = 'ovpc-v1';
+const CACHE_NAME = 'ovpc-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
