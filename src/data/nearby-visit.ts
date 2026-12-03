@@ -47,7 +47,12 @@ export const visitorLabels = {
 
 export const visitorInfo: Record<string, VisitorInfo> = {
   lighthouse: { source: municipalityGuide, address: 'Limani, Chania 731 32' },
-  'firka-fortress': { source: 'https://militarytourism.warmuseum.gr/en/attractions/fortress-firka', address: 'Akti Kountourioti, Chania 731 31', operator: ephorate, operatorSource: 'https://api.et.gr/apiFEK/2/2026/6405/pdf#page=27' },
+  'firka-fortress': {
+    source: 'https://api.et.gr/apiFEK/2/2026/6405/pdf#page=27',
+    address: 'Akti Kountourioti, Chania 731 31',
+    operator: ephorate,
+    hours: texts('2026 年 11 月至 2027 年 3 月，周一至周五 08:00–15:00，周末关闭。', 'Nov 2026–Mar 2027, Mon–Fri 08:00–15:00. Closed weekends.', 'Νοέ. 2026–Μάρ. 2027, Δευ.–Παρ. 08:00–15:00. Κλειστά τα Σαββατοκύριακα.', 'Nov. 2026–März 2027, Mo–Fr 08:00–15:00. Am Wochenende geschlossen.', 'Nov. 2026–mars 2027, lun.–ven. 8 h–15 h. Fermé le week-end.'),
+  },
   'maritime-museum': {
     source: 'https://mar-mus-crete.gr/en/opening-hours-tickets-and-tours/',
     address: 'Akti Kountourioti, Firka Fortress, Chania 731 31',
@@ -88,7 +93,7 @@ export const visitorInfo: Record<string, VisitorInfo> = {
   'venizelos-tombs': { source: municipalityGuide, operator: city, operatorSource: 'https://www.chania.gr/enimerosi/nea/arxeia-dt/arxeiodt-2016/tafoivenizelou/', address: 'Profitis Ilias, Chania' },
   tabakaria: { source: 'https://www.discovergreece.com/experiences/neighbourhood-walk-chania', address: 'Chalepa, Chania' },
   'koum-kapi': { source: cultureGuide, operator: city, operatorRole: streetUpkeep, operatorSource: 'https://www.chania.gr/enimerosi/nea/arxeia-dt/arxeiodt-2024/koumkapi10102024/', address: 'Akti Miaouli, Chania 731 32' },
-  'nea-chora': { ...beachManagement, source: cultureGuide, address: 'Akti Papanikoli, Chania 731 31' },
+  'nea-chora': { ...beachManagement, source: 'https://www.chaniatourism.gr/beach/nea-chora/', address: 'Akti Papanikoli, Chania 731 31' },
   'municipal-garden': { source: municipalityGuide, operator: city, address: 'Andrea Papandreou, Chania' },
   'byzantine-collection': {
     source: 'https://archaeologicalmuseums.gr/en/museum/5df34af3deca5e2d79e8c160/byzantine-and-post-byzantine-collection-of-chania',
@@ -101,11 +106,11 @@ export const visitorInfo: Record<string, VisitorInfo> = {
   sabbionara: { source: municipalityGuide, address: 'Akti Miaouli, Chania 731 32' },
   kydonia: { source: 'https://www.hh.gr/en/destinations/kydonia/', operator: ephorate, address: 'Kanevaro, Kastelli, Chania 731 32' },
   'agii-apostoli': { operator: city, operatorSource: 'https://www.blueflag.gr/el/beach/ag-apostoloi-1', source: 'https://www.greeka.com/crete/chania/beaches/agioi-apostoloi/', address: 'Agioi Apostoloi, Chania' },
-  'golden-beach': { ...beachManagement, source: 'https://cretelocals.com/beaches/chrissi-akti-beach/', address: 'Chrissi Akti, Chania' },
-  kalathas: { ...beachManagement, source: 'https://www.greeka.com/crete/chania/beaches/kalathas/', address: 'Kalathas, Akrotiri, Chania' },
-  stavros: { ...beachManagement, source: cultureGuide, address: 'Stavros, Akrotiri, Chania' },
-  'seitan-limania': { source: cultureGuide, address: 'Seitan Limania, Akrotiri, Chania' },
-  marathi: { ...beachManagement, source: cultureGuide, address: 'Marathi, Akrotiri, Chania' },
+  'golden-beach': { ...beachManagement, source: 'https://www.chaniatourism.gr/beach/chryssi-akti/', address: 'Chrissi Akti, Chania' },
+  kalathas: { ...beachManagement, source: 'https://www.chaniatourism.gr/beach/kalathas/', address: 'Kalathas, Akrotiri, Chania' },
+  stavros: { ...beachManagement, source: 'https://www.chaniatourism.gr/beach/stavros/', address: 'Stavros, Akrotiri, Chania' },
+  'seitan-limania': { source: 'https://www.chaniatourism.gr/beach/seitan-limania-agios-stefanos/', address: 'Seitan Limania, Akrotiri, Chania' },
+  marathi: { ...beachManagement, source: 'https://www.chaniatourism.gr/beach/marathi/', address: 'Marathi, Akrotiri, Chania' },
   'agia-triada': { source: monasteries, address: 'Moni Agias Triados, Akrotiri, Chania 731 00' },
   gouverneto: { source: 'https://www.chaniatourism.gr/church-monastery/gouverneto-monastery-or-lady-of-angels/', address: 'Moni Gouvernetou, Akrotiri, Chania' },
   katholiko: { source: monasteries, address: 'Avlaki Gorge, Akrotiri, Chania' },
