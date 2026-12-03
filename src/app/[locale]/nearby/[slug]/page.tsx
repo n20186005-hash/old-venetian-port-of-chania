@@ -12,11 +12,9 @@ import { guideLabels, visitorInfo, visitorLabels } from '@/data/nearby-visit';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
 
-export function generateStaticParams() {
-  return places.map(({ slug }) => ({ slug }));
-}
-
-export const dynamicParams = false;
+// Resolve known slugs in the Worker instead of relying on the adapter's
+// storage of nested prerendered routes. Unknown slugs are checked below.
+export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
