@@ -7,37 +7,27 @@
       "zh": {
         "name": "哈尼亚灯塔",
         "visit": "沿防波堤走到窄处，回头就能把港湾和彩色屋顶收进同一画面。",
-        "background": "灯塔立在威尼斯防波堤末端，今天的塔身主要形成于埃及统治时期。",
-        "tip": "在旧港西岸就能拍到灯塔全景。走防波堤请穿防滑鞋，海浪打上堤面时留在岸边。",
-        "tagline": "从防波堤尽头回望旧港"
+        "background": "灯塔立在威尼斯防波堤末端，今天的塔身主要形成于埃及统治时期。"
       },
       "en": {
         "name": "Chania Lighthouse",
         "visit": "Follow the breakwater toward its narrow end, then turn back for a frame of the harbour and its colourful roofline.",
-        "background": "The present tower took shape mainly under Egyptian rule, at the tip of the Venetian breakwater.",
-        "tip": "The west quay gives a full view of the lighthouse. Wear grippy shoes on the breakwater and stay on the quay if waves wash over it.",
-        "tagline": "Harbour views from the breakwater"
+        "background": "The present tower took shape mainly under Egyptian rule, at the tip of the Venetian breakwater."
       },
       "el": {
         "name": "Φάρος Χανίων",
         "visit": "Προχωρήστε στον λιμενοβραχίονα και γυρίστε προς το λιμάνι για να χωρέσουν στο κάδρο και οι πολύχρωμες στέγες.",
-        "background": "Ο σημερινός φάρος πήρε μορφή κυρίως επί Αιγυπτιοκρατίας, στην άκρη του ενετικού λιμενοβραχίονα.",
-        "tip": "Ο φάρος φαίνεται ολόκληρος από τη δυτική προκυμαία. Φορέστε αντιολισθητικά παπούτσια στον λιμενοβραχίονα και μείνετε στην προκυμαία αν τον σκεπάζουν κύματα.",
-        "tagline": "Θέα από τον λιμενοβραχίονα"
+        "background": "Ο σημερινός φάρος πήρε μορφή κυρίως επί Αιγυπτιοκρατίας, στην άκρη του ενετικού λιμενοβραχίονα."
       },
       "de": {
         "name": "Leuchtturm von Chania",
         "visit": "Gehen Sie auf der Mole bis zur schmalen Passage und blicken Sie zurück auf Hafen und bunte Dächer.",
-        "background": "Der heutige Turm an der Spitze der venezianischen Mole entstand vor allem unter ägyptischer Herrschaft.",
-        "tip": "Vom Westkai sehen Sie den ganzen Leuchtturm. Tragen Sie auf der Mole Schuhe mit Profil und bleiben Sie bei überspülter Mole am Kai.",
-        "tagline": "Hafenblick von der Mole"
+        "background": "Der heutige Turm an der Spitze der venezianischen Mole entstand vor allem unter ägyptischer Herrschaft."
       },
       "fr": {
         "name": "Phare de La Canée",
         "visit": "Avancez sur la jetée, puis retournez-vous pour cadrer le port et ses toits colorés.",
-        "background": "La tour actuelle, au bout de la digue vénitienne, a surtout pris forme sous la domination égyptienne.",
-        "tip": "Le quai ouest offre une vue entière du phare. Portez des chaussures adhérentes sur la digue et restez sur le quai si les vagues la recouvrent.",
-        "tagline": "Vue sur le port depuis la digue"
+        "background": "La tour actuelle, au bout de la digue vénitienne, a surtout pris forme sous la domination égyptienne."
       }
     }
   },
@@ -49,37 +39,27 @@
       "zh": {
         "name": "菲尔卡堡垒",
         "visit": "从旧港西端走向堡墙，留意城防如何卡住港口入口，再隔水拍对岸灯塔。",
-        "background": "堡垒占据港口西侧入口，城墙从岸边向海面突出，正对防波堤。",
-        "tip": "把堡垒外墙和海事博物馆当成两站。先到西侧码头看城墙，再按博物馆自己的时段进馆。",
-        "tagline": "守在港口西侧的石砌堡垒"
+        "background": "堡垒占据港口西侧入口，城墙从岸边向海面突出，正对防波堤。"
       },
       "en": {
         "name": "Firka Fortress",
         "visit": "Walk to the ramparts at the west end of the harbour and see how they guard the entrance before framing the lighthouse across the water.",
-        "background": "The fortress controls the western side of the harbour entrance, with ramparts projecting toward the breakwater.",
-        "tip": "Treat the ramparts and Maritime Museum as separate stops. Start on the west quay for the walls and follow the museum’s own hours for entry.",
-        "tagline": "The stone fortress at the west harbour entrance"
+        "background": "The fortress controls the western side of the harbour entrance, with ramparts projecting toward the breakwater."
       },
       "el": {
         "name": "Φρούριο Φιρκά",
         "visit": "Στο δυτικό άκρο του λιμανιού δείτε πώς τα τείχη ελέγχουν την είσοδο και φωτογραφίστε τον φάρο απέναντι.",
-        "background": "Το φρούριο δεσπόζει στη δυτική πλευρά της εισόδου, με τείχη που προβάλλουν προς τον λιμενοβραχίονα.",
-        "tip": "Δείτε τα τείχη και το Ναυτικό Μουσείο ως χωριστές στάσεις. Ξεκινήστε στη δυτική προκυμαία και μπείτε στο μουσείο με βάση το δικό του ωράριο.",
-        "tagline": "Το πέτρινο φρούριο στη δυτική είσοδο"
+        "background": "Το φρούριο δεσπόζει στη δυτική πλευρά της εισόδου, με τείχη που προβάλλουν προς τον λιμενοβραχίονα."
       },
       "de": {
         "name": "Festung Firkas",
         "visit": "Am Westende des Hafens sehen Sie, wie die Mauern die Einfahrt sichern. Gegenüber liegt der Leuchtturm.",
-        "background": "Die Festung liegt westlich der Hafeneinfahrt. Ihre Mauern ragen in Richtung Mole vor.",
-        "tip": "Planen Sie Mauern und Schifffahrtsmuseum als zwei Stationen. Beginnen Sie am Westkai und richten Sie den Museumsbesuch nach dessen Öffnungszeiten.",
-        "tagline": "Steinfestung an der westlichen Hafeneinfahrt"
+        "background": "Die Festung liegt westlich der Hafeneinfahrt. Ihre Mauern ragen in Richtung Mole vor."
       },
       "fr": {
         "name": "Forteresse de Firkas",
         "visit": "À l’ouest du port, observez comment les remparts dominent l’entrée, puis photographiez le phare en face.",
-        "background": "La forteresse domine l’ouest de l’entrée du port. Ses remparts avancent vers la digue.",
-        "tip": "Prévoyez deux étapes pour les remparts et le musée maritime. Commencez au quai ouest puis suivez les horaires propres au musée.",
-        "tagline": "Forteresse de pierre à l’entrée ouest du port"
+        "background": "La forteresse domine l’ouest de l’entrée du port. Ses remparts avancent vers la digue."
       }
     }
   },
@@ -91,37 +71,27 @@
       "zh": {
         "name": "克里特海事博物馆",
         "visit": "先看船模和海图，再从菲尔卡堡一侧回到岸边，把展厅里的港防和眼前的港口对起来。",
-        "background": "看船模和海图要去菲尔卡堡旁的主馆。港湾另一端的传统造船展有独立展址、票价和开放安排。",
-        "tip": "主馆最迟 15:30 入场；想同一天看传统造船展，先核对两个展址的开放日期。",
-        "tagline": "从船模与海图读懂克里特航海史"
+        "background": "看船模和海图要去菲尔卡堡旁的主馆。港湾另一端的传统造船展有独立展址、票价和开放安排。"
       },
       "en": {
         "name": "Maritime Museum of Crete",
         "visit": "Start with the ship models and charts, then return to the quay by Firka Fortress to connect the harbour defences with what you saw inside.",
-        "background": "The main museum by Firka holds ship models and charts. The traditional shipbuilding exhibition across the harbour has a separate venue, ticket and schedule.",
-        "tip": "Last entry to the main museum is at 15:30. Check both schedules if you want to see the shipbuilding exhibition on the same day.",
-        "tagline": "Cretan seafaring through models and charts"
+        "background": "The main museum by Firka holds ship models and charts. The traditional shipbuilding exhibition across the harbour has a separate venue, ticket and schedule."
       },
       "el": {
         "name": "Ναυτικό Μουσείο Κρήτης",
         "visit": "Ξεκινήστε με τα ομοιώματα πλοίων και τους χάρτες και επιστρέψτε στην προκυμαία του Φιρκά για να δείτε την οχύρωση από κοντά.",
-        "background": "Τα ομοιώματα και οι χάρτες βρίσκονται στο κεντρικό μουσείο δίπλα στον Φιρκά. Η έκθεση ναυπηγικής απέναντι έχει δικό της χώρο, εισιτήριο και ωράριο.",
-        "tip": "Η τελευταία είσοδος στο κεντρικό μουσείο είναι στις 15:30. Ελέγξτε και τα δύο ωράρια για επίσκεψη την ίδια ημέρα.",
-        "tagline": "Η ναυτική ιστορία της Κρήτης μέσα από ομοιώματα και χάρτες"
+        "background": "Τα ομοιώματα και οι χάρτες βρίσκονται στο κεντρικό μουσείο δίπλα στον Φιρκά. Η έκθεση ναυπηγικής απέναντι έχει δικό της χώρο, εισιτήριο και ωράριο."
       },
       "de": {
         "name": "Schifffahrtsmuseum von Kreta",
         "visit": "Beginnen Sie mit Schiffsmodellen und Seekarten. Vergleichen Sie die Hafenbefestigung anschließend mit dem Blick vom Kai am Firkas.",
-        "background": "Schiffsmodelle und Seekarten stehen im Hauptmuseum am Firkas. Die Schiffbauausstellung am anderen Hafenende hat einen eigenen Ort, Eintritt und Zeitplan.",
-        "tip": "Letzter Einlass im Hauptmuseum ist um 15:30 Uhr. Prüfen Sie beide Zeiten bei Besuch der Schiffbauausstellung am selben Tag.",
-        "tagline": "Kretas Seefahrt in Modellen und Seekarten"
+        "background": "Schiffsmodelle und Seekarten stehen im Hauptmuseum am Firkas. Die Schiffbauausstellung am anderen Hafenende hat einen eigenen Ort, Eintritt und Zeitplan."
       },
       "fr": {
         "name": "Musée maritime de Crète",
         "visit": "Commencez par les maquettes et les cartes marines, puis retrouvez sur le quai du Firkas les défenses du port vues au musée.",
-        "background": "Les maquettes et les cartes sont au musée principal près du Firkas. L’exposition de construction navale, à l’autre bout du port, a son propre lieu, billet et horaire.",
-        "tip": "La dernière entrée au musée principal se fait à 15 h 30. Vérifiez les deux horaires pour voir aussi l’exposition navale le même jour.",
-        "tagline": "La navigation crétoise à travers maquettes et cartes"
+        "background": "Les maquettes et les cartes sont au musée principal près du Firkas. L’exposition de construction navale, à l’autre bout du port, a son propre lieu, billet et horaire."
       }
     }
   },
@@ -133,37 +103,27 @@
       "zh": {
         "name": "哈尼亚海滨清真寺",
         "visit": "从港湾内侧看主穹顶和小穹顶的层次，走到岸线转角再把建筑连同水面拍进画面。",
-        "background": "这座奥斯曼时期建筑直接面朝水面，低拱廊环绕主穹顶。游览以码头外观为主，有展览时可再安排入内。",
-        "tip": "先在码头拍外观，想进展厅就看港口基金会的展览日历。",
-        "tagline": "港湾边的奥斯曼穹顶"
+        "background": "这座奥斯曼时期建筑直接面朝水面，低拱廊环绕主穹顶。游览以码头外观为主，有展览时可再安排入内。"
       },
       "en": {
         "name": "Yali Mosque",
         "visit": "See how the small domes sit around the main dome from inside the harbour, then use the bend in the quay to include the water in your photo.",
-        "background": "The Ottoman building faces the water, with low arcades around its main dome. Start with the exterior and add an indoor visit when an exhibition is on.",
-        "tip": "Photograph the exterior from the quay, then use the port fund’s exhibition calendar to plan an indoor visit.",
-        "tagline": "Ottoman domes on the waterfront"
+        "background": "The Ottoman building faces the water, with low arcades around its main dome. Start with the exterior and add an indoor visit when an exhibition is on."
       },
       "el": {
         "name": "Γιαλί Τζαμί",
         "visit": "Δείτε τους μικρούς τρούλους γύρω από τον κεντρικό και φωτογραφίστε το κτίριο μαζί με το νερό από τη στροφή της προκυμαίας.",
-        "background": "Το οθωμανικό κτίριο βλέπει στο νερό, με χαμηλές καμάρες γύρω από τον τρούλο. Ξεκινήστε από το εξωτερικό και μπείτε όταν φιλοξενείται έκθεση.",
-        "tip": "Φωτογραφίστε το εξωτερικό από την προκυμαία και συμβουλευτείτε το ημερολόγιο εκθέσεων του Λιμενικού Ταμείου για το εσωτερικό.",
-        "tagline": "Οθωμανικοί τρούλοι στην προκυμαία"
+        "background": "Το οθωμανικό κτίριο βλέπει στο νερό, με χαμηλές καμάρες γύρω από τον τρούλο. Ξεκινήστε από το εξωτερικό και μπείτε όταν φιλοξενείται έκθεση."
       },
       "de": {
         "name": "Janitscharenmoschee",
         "visit": "Vom Hafenbecken aus erkennen Sie die Abstufung der Kuppeln. An der Kaikurve passt auch das Wasser ins Bild.",
-        "background": "Der osmanische Bau steht am Wasser. Niedrige Arkaden umgeben die Hauptkuppel. Besichtigen Sie zuerst das Äußere und gehen Sie bei einer Ausstellung hinein.",
-        "tip": "Fotografieren Sie zuerst vom Kai und nutzen Sie für den Innenbesuch den Ausstellungskalender des Hafenfonds.",
-        "tagline": "Osmanische Kuppeln am Wasser"
+        "background": "Der osmanische Bau steht am Wasser. Niedrige Arkaden umgeben die Hauptkuppel. Besichtigen Sie zuerst das Äußere und gehen Sie bei einer Ausstellung hinein."
       },
       "fr": {
         "name": "Mosquée des Janissaires",
         "visit": "Depuis le bassin, observez les petites coupoles autour du dôme principal. Au coude du quai, incluez l’eau dans votre cadre.",
-        "background": "L’édifice ottoman donne sur l’eau. Des arcades basses entourent le dôme. Commencez par l’extérieur, puis entrez si une exposition est en cours.",
-        "tip": "Photographiez l’extérieur depuis le quai et consultez le calendrier du fonds portuaire pour visiter l’intérieur.",
-        "tagline": "Des coupoles ottomanes au bord de l’eau"
+        "background": "L’édifice ottoman donne sur l’eau. Des arcades basses entourent le dôme. Commencez par l’extérieur, puis entrez si une exposition est en cours."
       }
     }
   },
@@ -175,37 +135,27 @@
       "zh": {
         "name": "威尼斯船坞",
         "visit": "走到港湾东侧，沿岸看一排高拱门。退到码头外沿，连拍几道拱门更能看清船坞的尺度。",
-        "background": "朝向水面的拱形长厅曾用于维修与储放船只。拱口的高宽与厅身的纵深都与造船用途有关。",
-        "tip": "沿港湾东侧水边看拱门的排列。遇到修复围挡，从开放的码头一侧绕行。",
-        "tagline": "沿水岸辨认威尼斯船坞的连排拱门"
+        "background": "朝向水面的拱形长厅曾用于维修与储放船只。拱口的高宽与厅身的纵深都与造船用途有关。"
       },
       "en": {
         "name": "Venetian Shipyards",
         "visit": "On the east side of the harbour, follow the row of tall arches. Step back on the quay to fit several bays into one frame and see the scale of the shipyards.",
-        "background": "The long vaulted halls facing the water served for ship repair and storage. Their tall openings and depth reflect that purpose.",
-        "tip": "Follow the waterfront to compare the vaulted openings. Use the open quay around any restoration barriers.",
-        "tagline": "A waterfront row of Venetian shipyard arches"
+        "background": "The long vaulted halls facing the water served for ship repair and storage. Their tall openings and depth reflect that purpose."
       },
       "el": {
         "name": "Ενετικά Νεώρια",
         "visit": "Στην ανατολική πλευρά ακολουθήστε τις ψηλές καμάρες. Από πιο πίσω στην προκυμαία φαίνεται καλύτερα η κλίμακα των Νεωρίων.",
-        "background": "Οι μακρόστενες θολωτές αίθουσες χρησίμευαν για επισκευή και φύλαξη πλοίων. Το ύψος των ανοιγμάτων και το βάθος τους δείχνουν τη χρήση τους.",
-        "tip": "Ακολουθήστε την προκυμαία για να συγκρίνετε τα θολωτά ανοίγματα και παρακάμψτε τα εργοτάξια από τα ανοιχτά τμήματα.",
-        "tagline": "Σειρά από ενετικές καμάρες στην προκυμαία"
+        "background": "Οι μακρόστενες θολωτές αίθουσες χρησίμευαν για επισκευή και φύλαξη πλοίων. Το ύψος των ανοιγμάτων και το βάθος τους δείχνουν τη χρήση τους."
       },
       "de": {
         "name": "Venezianische Werfthallen",
         "visit": "Folgen Sie am Osthafen den hohen Bögen. Mit etwas Abstand am Kai sehen Sie mehrere Hallen und ihre Dimensionen auf einmal.",
-        "background": "Die langen Gewölbehallen zum Wasser dienten der Schiffsreparatur und Unterbringung. Hohe Öffnungen und große Tiefe zeigen diese Funktion.",
-        "tip": "Vergleichen Sie die Gewölbeöffnungen vom Ufer aus und umgehen Sie Baustellen auf dem offenen Kai.",
-        "tagline": "Venezianische Werftbögen am Kai"
+        "background": "Die langen Gewölbehallen zum Wasser dienten der Schiffsreparatur und Unterbringung. Hohe Öffnungen und große Tiefe zeigen diese Funktion."
       },
       "fr": {
         "name": "Arsenaux vénitiens",
         "visit": "Suivez les hautes arcades à l’est du port. Prenez du recul sur le quai pour cadrer plusieurs travées et saisir leur échelle.",
-        "background": "Les longues salles voûtées servaient à réparer et abriter les navires. La hauteur des ouvertures et la profondeur des travées témoignent de cet usage.",
-        "tip": "Longez le quai pour comparer les ouvertures voûtées et contournez les travaux par la partie ouverte.",
-        "tagline": "Les arches des arsenaux vénitiens le long du quai"
+        "background": "Les longues salles voûtées servaient à réparer et abriter les navires. La hauteur des ouvertures et la profondeur des travées témoignent de cet usage."
       }
     }
   },
@@ -217,37 +167,27 @@
       "zh": {
         "name": "埃茨哈伊姆犹太会堂",
         "visit": "从孔迪拉基街拐进小巷找会堂入口。留时间看庭院和内部说明，参观时放轻声音。",
-        "background": "会堂位于旧犹太街区，至今仍举行礼拜。十人以上团体须至少提前 24 小时联系会堂。",
-        "tip": "从孔迪拉基街转入支巷找入口。十人以上的团体提前至少一天联系会堂。",
-        "tagline": "犹太街区巷内的会堂与庭院"
+        "background": "会堂位于旧犹太街区，至今仍举行礼拜。十人以上团体须至少提前 24 小时联系会堂。"
       },
       "en": {
         "name": "Etz Hayyim Synagogue",
         "visit": "Turn off Kondylaki Street into the lane for the entrance. Give yourself time for the courtyard and interpretation, and keep voices low inside.",
-        "background": "The synagogue in the old Jewish quarter remains a place of worship. Groups over ten should contact it at least 24 hours ahead.",
-        "tip": "Find the entrance in the lane off Kondylaki. Groups of more than ten should contact the synagogue at least a day ahead.",
-        "tagline": "A synagogue and courtyard tucked into the Jewish quarter"
+        "background": "The synagogue in the old Jewish quarter remains a place of worship. Groups over ten should contact it at least 24 hours ahead."
       },
       "el": {
         "name": "Συναγωγή Ετζ Χαγίμ",
         "visit": "Στρίψτε από την Κονδυλάκη στο στενό της εισόδου. Αφιερώστε χρόνο στην αυλή και στο ενημερωτικό υλικό, με χαμηλή φωνή στο εσωτερικό.",
-        "background": "Η συναγωγή της παλιάς εβραϊκής συνοικίας παραμένει χώρος λατρείας. Ομάδες άνω των δέκα ατόμων επικοινωνούν τουλάχιστον 24 ώρες νωρίτερα.",
-        "tip": "Η είσοδος βρίσκεται σε πάροδο της Κονδυλάκη. Ομάδες άνω των δέκα επικοινωνούν τουλάχιστον μία ημέρα πριν.",
-        "tagline": "Συναγωγή και αυλή στην εβραϊκή συνοικία"
+        "background": "Η συναγωγή της παλιάς εβραϊκής συνοικίας παραμένει χώρος λατρείας. Ομάδες άνω των δέκα ατόμων επικοινωνούν τουλάχιστον 24 ώρες νωρίτερα."
       },
       "de": {
         "name": "Etz-Hayyim-Synagoge",
         "visit": "Biegen Sie von der Kondylaki-Straße in die Gasse zum Eingang ab. Nehmen Sie sich Zeit für den Hof und die Erläuterungen und sprechen Sie drinnen leise.",
-        "background": "Die Synagoge im alten jüdischen Viertel ist weiterhin ein Gotteshaus. Gruppen über zehn Personen melden sich mindestens 24 Stunden vorher an.",
-        "tip": "Der Eingang liegt in einer Seitengasse der Kondylaki. Gruppen über zehn melden sich mindestens einen Tag vorher.",
-        "tagline": "Synagoge und Innenhof im jüdischen Viertel"
+        "background": "Die Synagoge im alten jüdischen Viertel ist weiterhin ein Gotteshaus. Gruppen über zehn Personen melden sich mindestens 24 Stunden vorher an."
       },
       "fr": {
         "name": "Synagogue Etz Hayyim",
         "visit": "Quittez la rue Kondylaki par la ruelle de l’entrée. Prenez le temps de voir la cour et les panneaux, en parlant à voix basse à l’intérieur.",
-        "background": "Dans l’ancien quartier juif, la synagogue demeure un lieu de culte. Les groupes de plus de dix personnes la contactent au moins 24 heures à l’avance.",
-        "tip": "L’entrée se trouve dans une ruelle de Kondylaki. Les groupes de plus de dix préviennent la synagogue au moins un jour avant.",
-        "tagline": "Synagogue et cour dans l’ancien quartier juif"
+        "background": "Dans l’ancien quartier juif, la synagogue demeure un lieu de culte. Les groupes de plus de dix personnes la contactent au moins 24 heures à l’avance."
       }
     }
   },
@@ -259,37 +199,27 @@
       "zh": {
         "name": "三殉道者主教座堂",
         "visit": "从哈利宗街走到教堂广场，先看正立面，再进堂看圣像屏。礼拜时给进出的信徒留出通道。",
-        "background": "教堂广场紧邻老城主步行轴线。看完带拱门和钟楼的立面，从哈利宗街下行便回到港边。",
-        "tip": "先到广场看立面。堂内举行礼拜时，把这站改为广场外观欣赏。",
-        "tagline": "从老城步行街走进主教座堂广场"
+        "background": "教堂广场紧邻老城主步行轴线。看完带拱门和钟楼的立面，从哈利宗街下行便回到港边。"
       },
       "en": {
         "name": "Trimartyri Cathedral",
         "visit": "Walk off Chalidon Street into the square, see the façade first and then look for the icon screen inside. Keep the doorway clear during services.",
-        "background": "The cathedral square opens onto a main pedestrian route. After seeing the arched front and bell tower, follow Chalidon downhill to the harbour.",
-        "tip": "Start with the façade from the square. During a service, make this an exterior stop.",
-        "tagline": "The cathedral square off a main old-town lane"
+        "background": "The cathedral square opens onto a main pedestrian route. After seeing the arched front and bell tower, follow Chalidon downhill to the harbour."
       },
       "el": {
         "name": "Μητρόπολη Εισοδίων της Θεοτόκου",
         "visit": "Από τη Χάληδων βγείτε στην πλατεία, δείτε πρώτα την πρόσοψη και ύστερα το τέμπλο. Στις ακολουθίες αφήστε ελεύθερη την είσοδο.",
-        "background": "Η πλατεία ανοίγει σε βασικό πεζόδρομο. Αφού δείτε τις καμάρες και το καμπαναριό, κατεβείτε τη Χάληδων προς το λιμάνι.",
-        "tip": "Ξεκινήστε με την πρόσοψη από την πλατεία. Στη διάρκεια ακολουθίας μείνετε στον εξωτερικό χώρο.",
-        "tagline": "Η πλατεία της Μητρόπολης στην παλιά πόλη"
+        "background": "Η πλατεία ανοίγει σε βασικό πεζόδρομο. Αφού δείτε τις καμάρες και το καμπαναριό, κατεβείτε τη Χάληδων προς το λιμάνι."
       },
       "de": {
         "name": "Trimartyri-Kathedrale",
         "visit": "Von der Chalidon-Straße gelangen Sie auf den Platz. Sehen Sie zuerst die Fassade und drinnen die Ikonostase. Halten Sie beim Gottesdienst den Eingang frei.",
-        "background": "Der Platz liegt an einer Hauptfußgängerachse. Nach Arkaden und Glockenturm führt die Chalidon-Straße hinunter zum Hafen.",
-        "tip": "Beginnen Sie mit der Fassade vom Platz. Während eines Gottesdienstes bleiben Sie draußen.",
-        "tagline": "Der Domplatz an der Altstadtgasse"
+        "background": "Der Platz liegt an einer Hauptfußgängerachse. Nach Arkaden und Glockenturm führt die Chalidon-Straße hinunter zum Hafen."
       },
       "fr": {
         "name": "Cathédrale de la Présentation-de-la-Vierge",
         "visit": "Depuis la rue Chalidon, débouchez sur la place, regardez la façade puis l’iconostase. Dégagez l’entrée pendant les offices.",
-        "background": "La place donne sur un axe piéton. Après les arcades et le clocher, descendez la rue Chalidon vers le port.",
-        "tip": "Commencez par la façade depuis la place. Pendant un office, restez à l’extérieur.",
-        "tagline": "La place de la cathédrale dans la vieille ville"
+        "background": "La place donne sur un axe piéton. Après les arcades et le clocher, descendez la rue Chalidon vers le port."
       }
     }
   },
@@ -301,37 +231,27 @@
       "zh": {
         "name": "斯普兰齐亚圣尼古拉教堂",
         "visit": "站到斯普兰齐亚广场另一侧，找同一座教堂的钟楼和宣礼塔，再沿广场转一圈看两座塔的比例。",
-        "background": "宣礼塔记录了建筑曾改作清真寺的历史，另一侧钟楼则延续今天教堂的用途。",
-        "tip": "从广场退几步再找角度，让钟楼和宣礼塔同时入镜。",
-        "tagline": "在斯普兰齐亚广场同看钟楼和宣礼塔"
+        "background": "宣礼塔记录了建筑曾改作清真寺的历史，另一侧钟楼则延续今天教堂的用途。"
       },
       "en": {
         "name": "Agios Nikolaos Church",
         "visit": "Cross Splantzia Square to fit the church bell tower and minaret into one view, then circle the square to compare their proportions.",
-        "background": "The minaret records the building’s period as a mosque. The bell tower on the other side marks its use as a church today.",
-        "tip": "Step back across the square to get the bell tower and minaret into the same frame.",
-        "tagline": "A bell tower and minaret on Splantzia Square"
+        "background": "The minaret records the building’s period as a mosque. The bell tower on the other side marks its use as a church today."
       },
       "el": {
         "name": "Άγιος Νικόλαος Σπλάντζιας",
         "visit": "Περάστε απέναντι στην πλατεία Σπλάντζιας για να δείτε μαζί καμπαναριό και μιναρέ. Κάντε τον γύρο της πλατείας για να συγκρίνετε τις αναλογίες τους.",
-        "background": "Ο μιναρές θυμίζει την περίοδο λειτουργίας ως τζαμί. Το καμπαναριό στην άλλη πλευρά δείχνει τη σημερινή χρήση ως εκκλησία.",
-        "tip": "Κάντε πίσω στην πλατεία για να βάλετε καμπαναριό και μιναρέ στο ίδιο κάδρο.",
-        "tagline": "Καμπαναριό και μιναρές στη Σπλάντζια"
+        "background": "Ο μιναρές θυμίζει την περίοδο λειτουργίας ως τζαμί. Το καμπαναριό στην άλλη πλευρά δείχνει τη σημερινή χρήση ως εκκλησία."
       },
       "de": {
         "name": "Agios-Nikolaos-Kirche",
         "visit": "Von der anderen Seite des Splantzia-Platzes sehen Sie Glockenturm und Minarett zugleich. Beim Rundgang verändern sich ihre Proportionen im Blickfeld.",
-        "background": "Das Minarett erinnert an die Zeit als Moschee. Der Glockenturm gegenüber zeigt die heutige Nutzung als Kirche.",
-        "tip": "Treten Sie auf dem Platz zurück, um Glockenturm und Minarett zusammen aufzunehmen.",
-        "tagline": "Glockenturm und Minarett am Splantzia-Platz"
+        "background": "Das Minarett erinnert an die Zeit als Moschee. Der Glockenturm gegenüber zeigt die heutige Nutzung als Kirche."
       },
       "fr": {
         "name": "Église Saint-Nicolas de Splantzia",
         "visit": "Traversez la place Splantzia pour voir ensemble clocher et minaret, puis faites le tour de la place pour comparer leurs proportions.",
-        "background": "Le minaret rappelle l’époque où le bâtiment servait de mosquée. Le clocher de l’autre côté indique son usage actuel d’église.",
-        "tip": "Reculez sur la place pour cadrer le clocher et le minaret ensemble.",
-        "tagline": "Clocher et minaret sur la place Splantzia"
+        "background": "Le minaret rappelle l’époque où le bâtiment servait de mosquée. Le clocher de l’autre côté indique son usage actuel d’église."
       }
     }
   },
@@ -343,37 +263,27 @@
       "zh": {
         "name": "哈尼亚市立市场",
         "visit": "把市场当作老城步行的起点。从索福克利·韦尼泽洛斯广场看十字形市场的主立面，再沿老城街巷往港口走。",
-        "background": "市场的十字形平面组织起各条摊位通道。广场适合看主入口，计划进馆购物可先查看市政府公告。",
-        "tip": "把广场主入口作为会合点。以购物为主的游客出发前先看市政府发布的市场公告。",
-        "tagline": "在老城入口辨认十字形市场"
+        "background": "市场的十字形平面组织起各条摊位通道。广场适合看主入口，计划进馆购物可先查看市政府公告。"
       },
       "en": {
         "name": "Municipal Market of Chania",
         "visit": "Use the market as an old-town walking landmark. See the main front of the cruciform building from Sofokli Venizelou Square, then follow the lanes toward the harbour.",
-        "background": "The cruciform plan organises the market aisles. See the main entrance from the square and check municipal notices before planning to shop inside.",
-        "tip": "Use the square entrance as a meeting point. If shopping is the goal, check the city’s market notices before leaving.",
-        "tagline": "A cross-shaped market at the edge of the old town"
+        "background": "The cruciform plan organises the market aisles. See the main entrance from the square and check municipal notices before planning to shop inside."
       },
       "el": {
         "name": "Δημοτική Αγορά Χανίων",
         "visit": "Χρησιμοποιήστε την Αγορά ως αφετηρία. Δείτε την κύρια πρόσοψη του σταυροειδούς κτιρίου από την πλατεία Σοφοκλή Βενιζέλου και κατεβείτε προς το λιμάνι.",
-        "background": "Η σταυροειδής κάτοψη οργανώνει τους διαδρόμους. Δείτε την είσοδο από την πλατεία και ελέγξτε τις δημοτικές ανακοινώσεις πριν πάτε για ψώνια.",
-        "tip": "Ορίστε την είσοδο στην πλατεία ως σημείο συνάντησης. Για ψώνια, ελέγξτε πριν φύγετε τις δημοτικές ανακοινώσεις.",
-        "tagline": "Η σταυροειδής αγορά στην είσοδο της παλιάς πόλης"
+        "background": "Η σταυροειδής κάτοψη οργανώνει τους διαδρόμους. Δείτε την είσοδο από την πλατεία και ελέγξτε τις δημοτικές ανακοινώσεις πριν πάτε για ψώνια."
       },
       "de": {
         "name": "Städtische Markthalle Chania",
         "visit": "Die Markthalle ist ein guter Ausgangspunkt. Sehen Sie die Front des kreuzförmigen Gebäudes vom Sofokli-Venizelou-Platz und gehen Sie durch die Gassen zum Hafen.",
-        "background": "Der kreuzförmige Grundriss gliedert die Marktgänge. Sehen Sie den Eingang vom Platz und prüfen Sie vor einem Einkauf die Stadthinweise.",
-        "tip": "Treffen Sie sich am Eingang am Platz. Prüfen Sie vor einem Einkauf die städtischen Markthinweise.",
-        "tagline": "Kreuzförmige Markthalle am Altstadtrand"
+        "background": "Der kreuzförmige Grundriss gliedert die Marktgänge. Sehen Sie den Eingang vom Platz und prüfen Sie vor einem Einkauf die Stadthinweise."
       },
       "fr": {
         "name": "Marché municipal de La Canée",
         "visit": "Prenez le marché comme point de départ. Observez la façade du bâtiment cruciforme depuis la place Sofokli Venizelou, puis descendez vers le port par les ruelles.",
-        "background": "Le plan en croix structure les allées. Voyez l’entrée depuis la place et consultez les annonces municipales avant de prévoir des achats à l’intérieur.",
-        "tip": "Retrouvez-vous à l’entrée sur la place. Pour faire des achats, consultez d’abord les annonces municipales.",
-        "tagline": "Un marché en croix aux portes de la vieille ville"
+        "background": "Le plan en croix structure les allées. Voyez l’entrée depuis la place et consultez les annonces municipales avant de prévoir des achats à l’intérieur."
       }
     }
   },
@@ -385,37 +295,27 @@
       "zh": {
         "name": "哈尼亚考古博物馆",
         "visit": "把导航设到哈莱帕的现馆。看完米诺斯时期的展品，再去塔巴卡里亚看这一带的海岸。",
-        "background": "常设展从早期聚落讲到晚期古代。看完哈莱帕现馆的展品，可另走卡斯泰利看老城里的发掘区。",
-        "tip": "导航到哈莱帕的斯克拉街 15 号；老城圣方济各建筑是旧址。把周二闭馆纳入行程。",
-        "tagline": "从哈莱帕现馆看哈尼亚古代生活"
+        "background": "常设展从早期聚落讲到晚期古代。看完哈莱帕现馆的展品，可另走卡斯泰利看老城里的发掘区。"
       },
       "en": {
         "name": "Archaeological Museum of Chania",
         "visit": "Set navigation to the current museum in Halepa. After the Minoan exhibits, continue to Tabakaria to see this stretch of coast.",
-        "background": "The permanent exhibition runs from early settlement to late antiquity. After seeing the displays in Halepa, visit Kastelli separately for the old-town excavation.",
-        "tip": "Use 15 Skra Street in Halepa. The Franciscan building in the old town is the former site. The present museum closes on Tuesdays.",
-        "tagline": "Ancient Chania in the modern Halepa museum"
+        "background": "The permanent exhibition runs from early settlement to late antiquity. After seeing the displays in Halepa, visit Kastelli separately for the old-town excavation."
       },
       "el": {
         "name": "Αρχαιολογικό Μουσείο Χανίων",
         "visit": "Βάλτε προορισμό το σημερινό μουσείο στη Χαλέπα. Μετά τα μινωικά εκθέματα, συνεχίστε στα Ταμπακαριά για την ακτή.",
-        "background": "Η μόνιμη έκθεση φτάνει από την πρώιμη κατοίκηση έως την ύστερη αρχαιότητα. Μετά τη Χαλέπα, δείτε χωριστά τις ανασκαφές στο Καστέλι.",
-        "tip": "Πηγαίνετε στη Σκρα 15 στη Χαλέπα. Ο Άγιος Φραγκίσκος στην παλιά πόλη είναι η παλιά έδρα. Το σημερινό μουσείο κλείνει την Τρίτη.",
-        "tagline": "Η αρχαιότητα των Χανίων στο μουσείο της Χαλέπας"
+        "background": "Η μόνιμη έκθεση φτάνει από την πρώιμη κατοίκηση έως την ύστερη αρχαιότητα. Μετά τη Χαλέπα, δείτε χωριστά τις ανασκαφές στο Καστέλι."
       },
       "de": {
         "name": "Archäologisches Museum Chania",
         "visit": "Navigieren Sie zum heutigen Museum in Halepa. Nach den minoischen Exponaten lohnt sich der Weg zur Küste bei Tabakaria.",
-        "background": "Die Dauerausstellung reicht von der frühen Besiedlung bis zur Spätantike. Nach Halepa können Sie in Kastelli die Grabung der Altstadt besuchen.",
-        "tip": "Navigieren Sie zur Skra 15 in Halepa. Der Franziskanerbau in der Altstadt ist der frühere Standort. Dienstags ist das heutige Museum geschlossen.",
-        "tagline": "Das antike Chania im heutigen Museum in Halepa"
+        "background": "Die Dauerausstellung reicht von der frühen Besiedlung bis zur Spätantike. Nach Halepa können Sie in Kastelli die Grabung der Altstadt besuchen."
       },
       "fr": {
         "name": "Musée archéologique de La Canée",
         "visit": "Programmez le musée actuel à Halepa. Après les collections minoennes, poursuivez jusqu’au littoral de Tabakaria.",
-        "background": "L’exposition va du premier peuplement à l’Antiquité tardive. Après Halepa, prévoyez un arrêt à Kastelli pour les fouilles de la vieille ville.",
-        "tip": "Allez au 15 rue Skra à Halepa. Le bâtiment franciscain de la vieille ville est l’ancien site. Le musée actuel ferme le mardi.",
-        "tagline": "La Canée antique au musée actuel de Halepa"
+        "background": "L’exposition va du premier peuplement à l’Antiquité tardive. Après Halepa, prévoyez un arrêt à Kastelli pour les fouilles de la vieille ville."
       }
     }
   },
@@ -427,37 +327,27 @@
       "zh": {
         "name": "韦尼泽洛斯故居博物馆",
         "visit": "进哈莱帕的故居看家具、照片和政治生涯展陈，再步行去同区的考古博物馆。",
-        "background": "故居面向埃莱娜·韦尼泽洛斯广场，室内保留住宅尺度。冬季周末与工作日开放时段不同，连逛两馆时可先排这里。",
-        "tip": "故居周一闭馆。周末和工作日分开看时段，从埃莱娜·韦尼泽洛斯广场步行到入口。",
-        "tagline": "在故居看一位克里特政治家的日常"
+        "background": "故居面向埃莱娜·韦尼泽洛斯广场，室内保留住宅尺度。冬季周末与工作日开放时段不同，连逛两馆时可先排这里。"
       },
       "en": {
         "name": "Eleftherios Venizelos House Museum",
         "visit": "See the furnishings, photographs and political exhibits in the Halepa house, then walk to the archaeological museum in the same district.",
-        "background": "The house faces Elena Venizelou Square and keeps the scale of a private home. Winter weekend hours differ from weekdays, so plan around this visit first if combining museums.",
-        "tip": "The house closes on Mondays. Check weekday and weekend hours separately and approach from Elena Venizelou Square.",
-        "tagline": "A statesman’s life inside his Halepa home"
+        "background": "The house faces Elena Venizelou Square and keeps the scale of a private home. Winter weekend hours differ from weekdays, so plan around this visit first if combining museums."
       },
       "el": {
         "name": "Οικία-Μουσείο Ελευθερίου Βενιζέλου",
         "visit": "Στην οικία της Χαλέπας δείτε έπιπλα, φωτογραφίες και τεκμήρια της πολιτικής του πορείας. Συνεχίστε με τα πόδια στο αρχαιολογικό μουσείο.",
-        "background": "Η οικία βλέπει στην πλατεία Έλενας Βενιζέλου και διατηρεί την κλίμακα κατοικίας. Το χειμερινό ωράριο του Σαββατοκύριακου διαφέρει, οπότε οργανώστε πρώτα αυτή τη στάση.",
-        "tip": "Η οικία κλείνει τη Δευτέρα. Ελέγξτε χωριστά το ωράριο καθημερινών και Σαββατοκύριακου. Πλησιάστε από την πλατεία Έλενας Βενιζέλου.",
-        "tagline": "Η ζωή του πολιτικού στην οικία της Χαλέπας"
+        "background": "Η οικία βλέπει στην πλατεία Έλενας Βενιζέλου και διατηρεί την κλίμακα κατοικίας. Το χειμερινό ωράριο του Σαββατοκύριακου διαφέρει, οπότε οργανώστε πρώτα αυτή τη στάση."
       },
       "de": {
         "name": "Eleftherios-Venizelos-Haus",
         "visit": "Im Haus in Halepa sehen Sie Möbel, Fotos und Zeugnisse seiner politischen Laufbahn. Das archäologische Museum liegt im selben Viertel.",
-        "background": "Das Haus liegt am Elena-Venizelou-Platz und bewahrt den Wohncharakter. Im Winter gelten am Wochenende andere Zeiten. Planen Sie diesen Besuch zuerst.",
-        "tip": "Mo ist geschlossen. Prüfen Sie Werktags- und Wochenendzeiten gesondert und kommen Sie über den Elena-Venizelou-Platz.",
-        "tagline": "Das Leben eines Staatsmanns im Wohnhaus in Halepa"
+        "background": "Das Haus liegt am Elena-Venizelou-Platz und bewahrt den Wohncharakter. Im Winter gelten am Wochenende andere Zeiten. Planen Sie diesen Besuch zuerst."
       },
       "fr": {
         "name": "Maison-musée Elefthérios Venizélos",
         "visit": "Dans la maison de Halepa, découvrez le mobilier, les photos et les documents de sa carrière politique, puis rejoignez à pied le musée archéologique.",
-        "background": "La maison donne sur la place Elena Venizelou et conserve son échelle domestique. En hiver, les horaires diffèrent le week-end. Organisez d’abord cette visite.",
-        "tip": "La maison ferme le lundi. Vérifiez séparément les horaires de semaine et du week-end. Approchez depuis la place Elena Venizelou.",
-        "tagline": "La vie d’un homme d’État dans sa maison de Halepa"
+        "background": "La maison donne sur la place Elena Venizelou et conserve son échelle domestique. En hiver, les horaires diffèrent le week-end. Organisez d’abord cette visite."
       }
     }
   },
@@ -469,37 +359,27 @@
       "zh": {
         "name": "韦尼泽洛斯墓园",
         "visit": "先走到墓园观景处俯瞰哈尼亚，再回到墓碑和先知以利亚小教堂所在一侧。",
-        "background": "墓园在老城以东的高处。拍全城轮廓请选观景区的开阔位置，墓碑附近适合安静步行。",
-        "tip": "观景和纪念分开安排。先在开阔平台拍城市，接近墓碑时放低音量。",
-        "tagline": "城市东侧的纪念地与观景台"
+        "background": "墓园在老城以东的高处。拍全城轮廓请选观景区的开阔位置，墓碑附近适合安静步行。"
       },
       "en": {
         "name": "Venizelos Graves",
         "visit": "Start at the viewpoint overlooking Chania, then walk back toward the graves and the small church of Prophet Elijah.",
-        "background": "The graves lie on high ground east of the old town. Use the open viewpoint for the skyline and walk quietly near the memorials.",
-        "tip": "Use the open terrace for city photos and lower your voice when approaching the graves.",
-        "tagline": "A hilltop memorial and city viewpoint"
+        "background": "The graves lie on high ground east of the old town. Use the open viewpoint for the skyline and walk quietly near the memorials."
       },
       "el": {
         "name": "Τάφοι Βενιζέλων",
         "visit": "Ξεκινήστε από το σημείο με θέα στα Χανιά και επιστρέψτε προς τους τάφους και τον μικρό ναό του Προφήτη Ηλία.",
-        "background": "Οι τάφοι βρίσκονται ψηλά, ανατολικά της παλιάς πόλης. Φωτογραφίστε από το ανοιχτό σημείο και κινηθείτε ήσυχα κοντά στα μνημεία.",
-        "tip": "Φωτογραφίστε την πόλη από το ανοιχτό πλάτωμα και χαμηλώστε τη φωνή κοντά στους τάφους.",
-        "tagline": "Μνημείο και θέα στην πόλη από ψηλά"
+        "background": "Οι τάφοι βρίσκονται ψηλά, ανατολικά της παλιάς πόλης. Φωτογραφίστε από το ανοιχτό σημείο και κινηθείτε ήσυχα κοντά στα μνημεία."
       },
       "de": {
         "name": "Venizelos-Gräber",
         "visit": "Beginnen Sie am Aussichtspunkt über Chania und gehen Sie dann zu den Gräbern und der kleinen Prophet-Elias-Kirche zurück.",
-        "background": "Die Gräber liegen erhöht östlich der Altstadt. Nehmen Sie die Stadtsilhouette vom freien Aussichtspunkt auf und gehen Sie an den Gräbern leise vorbei.",
-        "tip": "Fotografieren Sie die Stadt von der freien Terrasse und sprechen Sie an den Gräbern leise.",
-        "tagline": "Gedenkstätte mit Stadtblick auf der Anhöhe"
+        "background": "Die Gräber liegen erhöht östlich der Altstadt. Nehmen Sie die Stadtsilhouette vom freien Aussichtspunkt auf und gehen Sie an den Gräbern leise vorbei."
       },
       "fr": {
         "name": "Tombes des Venizélos",
         "visit": "Commencez au belvédère sur La Canée, puis revenez vers les tombes et la petite église du prophète Élie.",
-        "background": "Les tombes sont sur les hauteurs à l’est. Photographiez la ville depuis le belvédère et marchez en silence près des monuments.",
-        "tip": "Photographiez la ville depuis la terrasse dégagée et baissez la voix près des tombes.",
-        "tagline": "Un mémorial en hauteur avec vue sur la ville"
+        "background": "Les tombes sont sur les hauteurs à l’est. Photographiez la ville depuis le belvédère et marchez en silence près des monuments."
       }
     }
   },
@@ -511,37 +391,27 @@
       "zh": {
         "name": "塔巴卡里亚制革老区",
         "visit": "沿公共街巷看制革厂紧贴岩岸的立面，从开阔处把旧厂墙和浪线拍在一起。",
-        "background": "旧制革厂依着岩岸密集排列，海边能看出厂房与工作岸线的关系。沿公街继续走可接哈莱帕。",
-        "tip": "沿公共巷道看旧厂房的海侧立面。拍照时留在路上，给住户和商家门口留出通道。",
-        "tagline": "贴着岩岸排列的旧制革厂房"
+        "background": "旧制革厂依着岩岸密集排列，海边能看出厂房与工作岸线的关系。沿公街继续走可接哈莱帕。"
       },
       "en": {
         "name": "Tabakaria",
         "visit": "Use the public lanes to see how the old tanneries sit against the rocky coast. From an open stretch, frame the workshop walls with the surf.",
-        "background": "The former tanneries line the rocky shore. The waterfront shows the relationship between workshops and their working shoreline. Continue along public streets through Halepa.",
-        "tip": "Use public lanes for the seaward façades. Stay on the street and leave home and business entrances clear.",
-        "tagline": "Former tanneries along a rocky waterfront"
+        "background": "The former tanneries line the rocky shore. The waterfront shows the relationship between workshops and their working shoreline. Continue along public streets through Halepa."
       },
       "el": {
         "name": "Ταμπακαριά",
         "visit": "Από τους δημόσιους δρόμους δείτε τα βυρσοδεψεία δίπλα στα βράχια. Σε ανοιχτό σημείο βάλτε στο κάδρο τους τοίχους και τον αφρό.",
-        "background": "Τα βυρσοδεψεία παρατάσσονται στη βραχώδη ακτή. Εκεί φαίνεται η σχέση των εργαστηρίων με τη θάλασσα. Συνεχίστε από τους δημόσιους δρόμους της Χαλέπας.",
-        "tip": "Δείτε τις όψεις προς τη θάλασσα από δημόσια στενά. Μείνετε στον δρόμο και αφήστε ελεύθερες τις εισόδους.",
-        "tagline": "Παλιά βυρσοδεψεία στη βραχώδη ακτή"
+        "background": "Τα βυρσοδεψεία παρατάσσονται στη βραχώδη ακτή. Εκεί φαίνεται η σχέση των εργαστηρίων με τη θάλασσα. Συνεχίστε από τους δημόσιους δρόμους της Χαλέπας."
       },
       "de": {
         "name": "Gerberviertel Tabakaria",
         "visit": "Von den öffentlichen Gassen sehen Sie die Gerbereien unmittelbar an der Felsküste. An freien Stellen passen Mauern und Brandung ins Bild.",
-        "background": "Die Gerbereien reihen sich am Felsufer. Dort erkennt man den Zusammenhang zwischen Werkstätten und Küste. Folgen Sie den öffentlichen Straßen durch Halepa.",
-        "tip": "Sehen Sie die Seefassaden von öffentlichen Gassen aus und halten Sie Haus- und Geschäftseingänge frei.",
-        "tagline": "Ehemalige Gerbereien an der Felsküste"
+        "background": "Die Gerbereien reihen sich am Felsufer. Dort erkennt man den Zusammenhang zwischen Werkstätten und Küste. Folgen Sie den öffentlichen Straßen durch Halepa."
       },
       "fr": {
         "name": "Quartier des tanneries de Tabakaria",
         "visit": "Depuis les rues publiques, observez les anciennes tanneries au ras des rochers. Cadrez les murs et l’écume depuis un espace dégagé.",
-        "background": "Les tanneries s’alignent au bord des rochers. Depuis le rivage, on comprend le lien entre les ateliers et la côte. Continuez par les rues publiques de Halepa.",
-        "tip": "Regardez les façades côté mer depuis les rues publiques et laissez libres les entrées des maisons et commerces.",
-        "tagline": "D’anciennes tanneries sur le littoral rocheux"
+        "background": "Les tanneries s’alignent au bord des rochers. Depuis le rivage, on comprend le lien entre les ateliers et la côte. Continuez par les rues publiques de Halepa."
       }
     }
   },
@@ -553,37 +423,27 @@
       "zh": {
         "name": "库姆卡皮海滨",
         "visit": "从旧港东端绕到这段海滨，沿步道看礁石边的浪，继续向东就能衔接哈莱帕一带。",
-        "background": "这段临海街道把港口东端和哈莱帕方向接起来。短程散步可从港口走到海滨后原路折返。",
-        "tip": "从港口东端走到阿克蒂米亚乌利滨海街。时间紧就在海滨折返，时间充裕再接哈莱帕。",
-        "tagline": "从港湾东端通往哈莱帕的海滨散步"
+        "background": "这段临海街道把港口东端和哈莱帕方向接起来。短程散步可从港口走到海滨后原路折返。"
       },
       "en": {
         "name": "Koum Kapi Waterfront",
         "visit": "Round the east end of the old harbour for this waterfront. Follow the promenade past the waves on the rocks and continue east toward Halepa.",
-        "background": "This seafront street connects the harbour’s east end with the route to Halepa. For a short outing, walk from the harbour to the waterfront and double back.",
-        "tip": "Walk from the east harbour to Akti Miaouli. Turn back at the seafront for a short walk or continue to Halepa.",
-        "tagline": "A seafront walk from the harbour to Halepa"
+        "background": "This seafront street connects the harbour’s east end with the route to Halepa. For a short outing, walk from the harbour to the waterfront and double back."
       },
       "el": {
         "name": "Παραλία Κουμ Καπί",
         "visit": "Περάστε ανατολικά από το παλιό λιμάνι και ακολουθήστε τον παραλιακό δρόμο δίπλα στα βράχια προς τη Χαλέπα.",
-        "background": "Ο παραλιακός δρόμος συνδέει το ανατολικό λιμάνι με τη διαδρομή προς Χαλέπα. Για σύντομη βόλτα, πηγαίνετε ως την παραλία και επιστρέψτε.",
-        "tip": "Περπατήστε από το ανατολικό λιμάνι ως την Ακτή Μιαούλη. Για σύντομη βόλτα γυρίστε στην παραλία ή συνεχίστε προς Χαλέπα.",
-        "tagline": "Παραλιακός περίπατος από το λιμάνι προς τη Χαλέπα"
+        "background": "Ο παραλιακός δρόμος συνδέει το ανατολικό λιμάνι με τη διαδρομή προς Χαλέπα. Για σύντομη βόλτα, πηγαίνετε ως την παραλία και επιστρέψτε."
       },
       "de": {
         "name": "Uferpromenade Koum Kapi",
         "visit": "Gehen Sie östlich um den alten Hafen herum. Die Promenade führt an der felsigen Uferlinie entlang weiter Richtung Halepa.",
-        "background": "Die Uferstraße verbindet den Osthafen mit dem Weg nach Halepa. Für einen kurzen Spaziergang gehen Sie bis zur Küste und wieder zurück.",
-        "tip": "Gehen Sie vom Osthafen zur Akti Miaouli. Kehren Sie für einen kurzen Spaziergang am Ufer um oder gehen Sie weiter nach Halepa.",
-        "tagline": "Uferspaziergang vom Hafen nach Halepa"
+        "background": "Die Uferstraße verbindet den Osthafen mit dem Weg nach Halepa. Für einen kurzen Spaziergang gehen Sie bis zur Küste und wieder zurück."
       },
       "fr": {
         "name": "Front de mer de Koum Kapi",
         "visit": "Contournez l’ancien port par l’est, longez les rochers sur la promenade, puis continuez vers Halepa.",
-        "background": "La rue côtière relie l’est du port à la direction de Halepa. Pour une sortie courte, gagnez le front de mer puis revenez sur vos pas.",
-        "tip": "Depuis l’est du port, rejoignez Akti Miaouli. Faites demi-tour au bord de l’eau pour une sortie courte ou poursuivez vers Halepa.",
-        "tagline": "Une promenade côtière du port vers Halepa"
+        "background": "La rue côtière relie l’est du port à la direction de Halepa. Pour une sortie courte, gagnez le front de mer puis revenez sur vos pas."
       }
     }
   },
@@ -595,37 +455,27 @@
       "zh": {
         "name": "新城海滩",
         "visit": "从旧港向西走到渔港旁，先在步道看小船，再到沙滩停留。想用餐就沿海滨一带找餐馆。",
-        "background": "沙滩和小渔港相邻。想散步优先走海滨街和岸边步道，想下水则直接导航到沙滩，并先看海况。",
-        "tip": "从旧港往西走，渔船和沙滩可连在同一趟散步里。游泳前先看海况。",
-        "tagline": "旧港以西的渔船、沙滩与海滨步道"
+        "background": "沙滩和小渔港相邻。想散步优先走海滨街和岸边步道，想下水则直接导航到沙滩，并先看海况。"
       },
       "en": {
         "name": "Nea Chora Beach",
         "visit": "Walk west from the old harbour to the fishing boats, then stop on the sand. For a meal, follow the beachfront past the tavernas.",
-        "background": "The beach sits beside a small fishing harbour. Use the waterfront street for a walk, or head straight to the sand and check conditions before swimming.",
-        "tip": "Walk west from the old harbour to combine the fishing boats and sand in one outing. Check the sea before swimming.",
-        "tagline": "Fishing boats and sand west of the old harbour"
+        "background": "The beach sits beside a small fishing harbour. Use the waterfront street for a walk, or head straight to the sand and check conditions before swimming."
       },
       "el": {
         "name": "Παραλία Νέας Χώρας",
         "visit": "Περπατήστε δυτικά από το παλιό λιμάνι ως τα ψαροκάικα και μετά καθίστε στην άμμο. Για φαγητό, ακολουθήστε τις ταβέρνες της παραλίας.",
-        "background": "Η αμμουδιά είναι δίπλα σε μικρό ψαρολίμανο. Για βόλτα ακολουθήστε τον παραλιακό δρόμο. Για μπάνιο πηγαίνετε στην άμμο και ελέγξτε τη θάλασσα.",
-        "tip": "Περπατήστε δυτικά από το λιμάνι για να δείτε ψαρόβαρκες και άμμο στην ίδια βόλτα. Ελέγξτε τη θάλασσα πριν μπείτε.",
-        "tagline": "Ψαρόβαρκες και άμμος δυτικά του λιμανιού"
+        "background": "Η αμμουδιά είναι δίπλα σε μικρό ψαρολίμανο. Για βόλτα ακολουθήστε τον παραλιακό δρόμο. Για μπάνιο πηγαίνετε στην άμμο και ελέγξτε τη θάλασσα."
       },
       "de": {
         "name": "Strand Nea Chora",
         "visit": "Gehen Sie westlich vom alten Hafen zu den Fischerbooten und dann an den Sandstrand. Die Tavernen liegen direkt am Ufer.",
-        "background": "Der Sandstrand liegt am kleinen Fischerhafen. Spazieren Sie an der Uferstraße oder gehen Sie zum Sand und prüfen vor dem Baden den Seegang.",
-        "tip": "Gehen Sie vom alten Hafen westwärts, um Fischerboote und Strand zu verbinden. Prüfen Sie vor dem Baden den Seegang.",
-        "tagline": "Fischerboote und Sand westlich des alten Hafens"
+        "background": "Der Sandstrand liegt am kleinen Fischerhafen. Spazieren Sie an der Uferstraße oder gehen Sie zum Sand und prüfen vor dem Baden den Seegang."
       },
       "fr": {
         "name": "Plage de Nea Chora",
         "visit": "Marchez vers l’ouest depuis le vieux port jusqu’aux bateaux de pêche, puis posez-vous sur le sable. Les tavernes bordent le front de mer.",
-        "background": "La plage jouxte le petit port de pêche. Pour marcher, suivez la rue du rivage. Pour vous baigner, gagnez le sable et vérifiez l’état de la mer.",
-        "tip": "Partez à l’ouest du vieux port pour voir les bateaux de pêche et la plage. Vérifiez la mer avant de vous baigner.",
-        "tagline": "Bateaux de pêche et sable à l’ouest du port"
+        "background": "La plage jouxte le petit port de pêche. Pour marcher, suivez la rue du rivage. Pour vous baigner, gagnez le sable et vérifiez l’état de la mer."
       }
     }
   },
@@ -637,37 +487,27 @@
       "zh": {
         "name": "哈尼亚市立花园",
         "visit": "把花园排在老城步行路线的休息段，在树荫里走一圈，再把钟楼作为出园时的方向标。",
-        "background": "花园树荫适合在逛过市场后休息，钟楼又是实用的出园方向标。拍钟楼可把树冠留在画面两侧。",
-        "tip": "把花园放在老城步行的中途休息段。用钟楼找方向，再从花园走向市场。",
-        "tagline": "老城步行途中有树荫的休息站"
+        "background": "花园树荫适合在逛过市场后休息，钟楼又是实用的出园方向标。拍钟楼可把树冠留在画面两侧。"
       },
       "en": {
         "name": "Municipal Garden of Chania",
         "visit": "Use the garden as a shady break in the city walk. Make a loop through the trees and use the clock tower to orient yourself on the way out.",
-        "background": "The garden makes a shady stop after the market; the clock tower helps orient you on the way out. Frame it between the trees.",
-        "tip": "Use the garden for a break during an old-town walk. Orient yourself by the clock tower before continuing to the market.",
-        "tagline": "A shady pause on a city walk"
+        "background": "The garden makes a shady stop after the market; the clock tower helps orient you on the way out. Frame it between the trees."
       },
       "el": {
         "name": "Δημοτικός Κήπος Χανίων",
         "visit": "Κάντε μια στάση στη σκιά του κήπου, περπατήστε ανάμεσα στα δέντρα και προσανατολιστείτε από το ρολόι όταν βγείτε.",
-        "background": "Ο κήπος προσφέρει σκιά μετά την Αγορά και ο πύργος του ρολογιού βοηθά στον προσανατολισμό. Φωτογραφίστε τον ανάμεσα στα δέντρα.",
-        "tip": "Κάντε στάση στον κήπο στη βόλτα της παλιάς πόλης. Προσανατολιστείτε από το ρολόι πριν συνεχίσετε στην Αγορά.",
-        "tagline": "Μια στάση στη σκιά κατά τη βόλτα στην πόλη"
+        "background": "Ο κήπος προσφέρει σκιά μετά την Αγορά και ο πύργος του ρολογιού βοηθά στον προσανατολισμό. Φωτογραφίστε τον ανάμεσα στα δέντρα."
       },
       "de": {
         "name": "Stadtgarten Chania",
         "visit": "Legen Sie im Stadtgarten eine schattige Pause ein. Gehen Sie eine Runde unter den Bäumen und orientieren Sie sich beim Ausgang am Uhrturm.",
-        "background": "Der Garten bietet nach dem Markt Schatten. Der Uhrturm hilft beim Ausgang als Orientierung und lässt sich zwischen den Bäumen fotografieren.",
-        "tip": "Machen Sie bei der Altstadtrunde eine Pause im Garten. Orientieren Sie sich am Uhrturm und gehen Sie weiter zum Markt.",
-        "tagline": "Eine schattige Pause beim Stadtspaziergang"
+        "background": "Der Garten bietet nach dem Markt Schatten. Der Uhrturm hilft beim Ausgang als Orientierung und lässt sich zwischen den Bäumen fotografieren."
       },
       "fr": {
         "name": "Jardin municipal de La Canée",
         "visit": "Faites une pause à l’ombre dans le jardin, bouclez un tour sous les arbres et repérez la sortie grâce à la tour de l’Horloge.",
-        "background": "Le jardin offre une pause ombragée après le marché. La tour de l’Horloge sert de repère à la sortie. Cadrez-la entre les arbres.",
-        "tip": "Faites halte au jardin pendant votre tour de la vieille ville. Repérez l’horloge avant de poursuivre vers le marché.",
-        "tagline": "Une pause à l’ombre pendant la promenade"
+        "background": "Le jardin offre une pause ombragée après le marché. La tour de l’Horloge sert de repère à la sortie. Cadrez-la entre les arbres."
       }
     }
   },
@@ -679,37 +519,27 @@
       "zh": {
         "name": "拜占庭与后拜占庭藏品馆",
         "visit": "到西部老城找圣萨尔瓦多旧修道院，在同一站看石砌空间和宗教艺术。",
-        "background": "马赛克、壁画和圣像陈列在原修道院教堂里。看展时可以同时观察高石拱与展品之间的空间关系。",
-        "tip": "展馆周二关闭。从泰奥托科普卢街 78 号进圣萨尔瓦多旧教堂，一边看藏品一边看石拱。",
-        "tagline": "在旧修道院石拱下看圣像与马赛克"
+        "background": "马赛克、壁画和圣像陈列在原修道院教堂里。看展时可以同时观察高石拱与展品之间的空间关系。"
       },
       "en": {
         "name": "Byzantine and Post-Byzantine Collection",
         "visit": "Find the former San Salvatore monastery in the western old town for stone architecture and religious art in one stop.",
-        "background": "Mosaics, frescoes and icons occupy the former monastery church. Look at how the exhibits sit beneath its high stone arches.",
-        "tip": "The collection closes on Tuesdays. Enter the former San Salvatore church at 78 Theotokopoulou and look at the stone arches alongside the displays.",
-        "tagline": "Icons and mosaics under the arches of a former monastery"
+        "background": "Mosaics, frescoes and icons occupy the former monastery church. Look at how the exhibits sit beneath its high stone arches."
       },
       "el": {
         "name": "Βυζαντινή και Μεταβυζαντινή Συλλογή Χανίων",
         "visit": "Στη δυτική παλιά πόλη αναζητήστε την παλιά μονή του Σαν Σαλβατόρε για τη λιθοδομή και τη θρησκευτική τέχνη.",
-        "background": "Ψηφιδωτά, τοιχογραφίες και εικόνες εκτίθενται στον πρώην ναό της μονής. Παρατηρήστε πώς εντάσσονται κάτω από τις ψηλές πέτρινες καμάρες.",
-        "tip": "Η συλλογή κλείνει την Τρίτη. Μπείτε στον παλιό ναό Σαν Σαλβατόρε από Θεοτοκοπούλου 78 και δείτε τα εκθέματα κάτω από τις πέτρινες καμάρες.",
-        "tagline": "Εικόνες και ψηφιδωτά κάτω από τις καμάρες της παλιάς μονής"
+        "background": "Ψηφιδωτά, τοιχογραφίες και εικόνες εκτίθενται στον πρώην ναό της μονής. Παρατηρήστε πώς εντάσσονται κάτω από τις ψηλές πέτρινες καμάρες."
       },
       "de": {
         "name": "Byzantinische Sammlung Chania",
         "visit": "Im früheren Kloster San Salvatore in der westlichen Altstadt treffen Steinarchitektur und religiöse Kunst aufeinander.",
-        "background": "Mosaiken, Fresken und Ikonen stehen in der ehemaligen Klosterkirche. Beachten Sie ihre Anordnung unter den hohen Steinbögen.",
-        "tip": "Dienstags geschlossen. Betreten Sie die ehemalige Kirche San Salvatore an der Theotokopoulou 78 und beachten Sie neben den Exponaten die Steinbögen.",
-        "tagline": "Ikonen und Mosaiken unter den Bögen eines alten Klosters"
+        "background": "Mosaiken, Fresken und Ikonen stehen in der ehemaligen Klosterkirche. Beachten Sie ihre Anordnung unter den hohen Steinbögen."
       },
       "fr": {
         "name": "Collection byzantine et post-byzantine",
         "visit": "Retrouvez l’ancien couvent San Salvatore à l’ouest de la vieille ville, où architecture de pierre et art religieux se côtoient.",
-        "background": "Mosaïques, fresques et icônes occupent l’ancienne église du couvent. Regardez comment elles s’inscrivent sous les grandes arcades de pierre.",
-        "tip": "La collection ferme le mardi. Entrez dans l’ancienne église San Salvatore au 78 Theotokopoulou et regardez aussi les arcs de pierre.",
-        "tagline": "Icônes et mosaïques sous les voûtes d’un ancien couvent"
+        "background": "Mosaïques, fresques et icônes occupent l’ancienne église du couvent. Regardez comment elles s’inscrivent sous les grandes arcades de pierre."
       }
     }
   },
@@ -721,37 +551,27 @@
       "zh": {
         "name": "圣方济各旧修道院",
         "visit": "在哈利宗街留意旧方济各会教堂的石门和立面。考古馆的现址在哈莱帕，想看藏品要去现馆。",
-        "background": "这里保留旧方济各会建筑的临街立面。隔着街巷取景时给行人留路，想看出土文物需前往哈莱帕现馆。",
-        "tip": "旧址适合作为临街建筑停留，想看考古藏品则另排哈莱帕现馆。",
-        "tagline": "老城街巷里的方济各会建筑旧址"
+        "background": "这里保留旧方济各会建筑的临街立面。隔着街巷取景时给行人留路，想看出土文物需前往哈莱帕现馆。"
       },
       "en": {
         "name": "Former Monastery of St Francis",
         "visit": "Look for the stone entrance and façade of the former Franciscan church on Chalidon Street. For the archaeological collections, go to the current museum in Halepa.",
-        "background": "The former Franciscan building retains its street façade. Leave room for pedestrians when photographing across the lane. The archaeological objects are now in Halepa.",
-        "tip": "Use the former site as a street-side architecture stop. Schedule the current museum in Halepa for the archaeological displays.",
-        "tagline": "A former Franciscan building in the old-town lanes"
+        "background": "The former Franciscan building retains its street façade. Leave room for pedestrians when photographing across the lane. The archaeological objects are now in Halepa."
       },
       "el": {
         "name": "Παλιά μονή Αγίου Φραγκίσκου",
         "visit": "Στη Χάληδων προσέξτε την πέτρινη είσοδο και την πρόσοψη της παλιάς φραγκισκανής εκκλησίας. Οι αρχαιολογικές συλλογές βρίσκονται στο σημερινό μουσείο στη Χαλέπα.",
-        "background": "Η πρόσοψη της πρώην φραγκισκανής μονής σώζεται στον δρόμο. Αφήστε χώρο στους πεζούς όταν φωτογραφίζετε. Τα ευρήματα βρίσκονται πλέον στη Χαλέπα.",
-        "tip": "Κάντε στάση για την αρχιτεκτονική από τον δρόμο. Για τα αρχαιολογικά εκθέματα προγραμματίστε το σημερινό μουσείο στη Χαλέπα.",
-        "tagline": "Πρώην φραγκισκανό κτίριο στα στενά της παλιάς πόλης"
+        "background": "Η πρόσοψη της πρώην φραγκισκανής μονής σώζεται στον δρόμο. Αφήστε χώρο στους πεζούς όταν φωτογραφίζετε. Τα ευρήματα βρίσκονται πλέον στη Χαλέπα."
       },
       "de": {
         "name": "Ehemaliges Kloster St. Franziskus",
         "visit": "An der Chalidon-Straße sehen Sie Portal und Fassade der ehemaligen Franziskanerkirche. Die archäologischen Sammlungen liegen heute im Museum in Halepa.",
-        "background": "Die Straßenfassade des ehemaligen Franziskanerbaus ist erhalten. Halten Sie beim Fotografieren den Gehweg frei. Die Funde sind heute in Halepa ausgestellt.",
-        "tip": "Die alte Stätte eignet sich für einen Architekturhalt von der Straße. Planen Sie für die Funde das heutige Museum in Halepa ein.",
-        "tagline": "Ehemaliger Franziskanerbau in den Altstadtgassen"
+        "background": "Die Straßenfassade des ehemaligen Franziskanerbaus ist erhalten. Halten Sie beim Fotografieren den Gehweg frei. Die Funde sind heute in Halepa ausgestellt."
       },
       "fr": {
         "name": "Ancien monastère Saint-François",
         "visit": "Dans la rue Chalidon, repérez le portail de pierre et la façade de l’ancienne église franciscaine. Les collections archéologiques sont au musée actuel de Halepa.",
-        "background": "La façade sur rue du bâtiment franciscain est conservée. Laissez passer les piétons en photographiant. Les objets archéologiques se trouvent désormais à Halepa.",
-        "tip": "Faites ici une halte architecturale depuis la rue. Pour les collections, prévoyez le musée actuel à Halepa.",
-        "tagline": "Un ancien bâtiment franciscain dans les ruelles"
+        "background": "La façade sur rue du bâtiment franciscain est conservée. Laissez passer les piétons en photographiant. Les objets archéologiques se trouvent désormais à Halepa."
       }
     }
   },
@@ -763,37 +583,27 @@
       "zh": {
         "name": "萨比奥纳拉城门",
         "visit": "从港湾东头走向库姆卡皮，经过城门时回望城墙和沿海开口，再顺路接上海滨步道。",
-        "background": "城门位于东侧城墙与海滨交界处。从公共道路正面可同看石砌门洞和周围防御工事。",
-        "tip": "从旧港东端接海滨步道，找石墙上的门洞。留在公共通道上观察。",
-        "tagline": "从城防石门走到哈尼亚东海滨"
+        "background": "城门位于东侧城墙与海滨交界处。从公共道路正面可同看石砌门洞和周围防御工事。"
       },
       "en": {
         "name": "Sabbionara Gate",
         "visit": "From the east end of the harbour, head toward Koum Kapi. At the gate look back at the wall and its coastal opening, then join the promenade.",
-        "background": "The gate marks the meeting of the eastern defences and the coast. From the public road, look at the entrance and surrounding stonework together.",
-        "tip": "Follow the seafront from the east end of the harbour and look for the gateway in the stone wall from the public path.",
-        "tagline": "From a fortified stone gate to the eastern seafront"
+        "background": "The gate marks the meeting of the eastern defences and the coast. From the public road, look at the entrance and surrounding stonework together."
       },
       "el": {
         "name": "Πύλη Σαμπιονάρα",
         "visit": "Από την ανατολική άκρη του λιμανιού κινηθείτε προς Κουμ Καπί. Στην πύλη κοιτάξτε πίσω προς το τείχος και συνεχίστε στον παραλιακό δρόμο.",
-        "background": "Η πύλη βρίσκεται στη συνάντηση των ανατολικών οχυρώσεων με την ακτή. Από τον δημόσιο δρόμο δείτε μαζί το άνοιγμα και τη λιθοδομή.",
-        "tip": "Ακολουθήστε την παραλία από το ανατολικό λιμάνι και αναζητήστε την πύλη στον πέτρινο τοίχο από τον δημόσιο δρόμο.",
-        "tagline": "Από την πέτρινη πύλη στην ανατολική παραλία"
+        "background": "Η πύλη βρίσκεται στη συνάντηση των ανατολικών οχυρώσεων με την ακτή. Από τον δημόσιο δρόμο δείτε μαζί το άνοιγμα και τη λιθοδομή."
       },
       "de": {
         "name": "Sabbionara-Tor",
         "visit": "Vom östlichen Hafenende geht es Richtung Koum Kapi. Blicken Sie am Tor auf die Mauer zurück und folgen Sie dann der Uferpromenade.",
-        "background": "Das Tor verbindet die östlichen Befestigungen mit der Küste. Von der öffentlichen Straße sieht man Toröffnung und Mauerwerk zusammen.",
-        "tip": "Folgen Sie ab dem Osthafen dem Ufer und suchen Sie das Tor in der Steinmauer vom öffentlichen Weg aus.",
-        "tagline": "Vom steinernen Festungstor ans Ostufer"
+        "background": "Das Tor verbindet die östlichen Befestigungen mit der Küste. Von der öffentlichen Straße sieht man Toröffnung und Mauerwerk zusammen."
       },
       "fr": {
         "name": "Porte Sabbionara",
         "visit": "Depuis l’est du port, marchez vers Koum Kapi. À la porte, retournez-vous vers le rempart avant de rejoindre la promenade.",
-        "background": "La porte se trouve à la jonction des fortifications orientales et du littoral. Depuis la voie publique, observez ensemble l’ouverture et les murs.",
-        "tip": "Depuis l’est du port, suivez le littoral et repérez la porte dans le mur depuis le passage public.",
-        "tagline": "D’une porte fortifiée au littoral est"
+        "background": "La porte se trouve à la jonction des fortifications orientales et du littoral. Depuis la voie publique, observez ensemble l’ouverture et les murs."
       }
     }
   },
@@ -805,37 +615,27 @@
       "zh": {
         "name": "卡斯泰利基多尼亚遗址",
         "visit": "走上卡斯泰利街区，在卡内瓦罗街从临街处观察发掘区的位置，体会遗址与现有街巷有多近。",
-        "background": "发掘区嵌在今天的卡斯泰利街巷之间。隔着围护观察现有街面与坑内遗迹的高差，出土展品可接着去哈莱帕看。",
-        "tip": "从卡内瓦罗街的围护外看遗址。想看出土文物的话，把哈莱帕考古馆排进同一天。",
-        "tagline": "从今天的街面俯看古代基多尼亚遗迹"
+        "background": "发掘区嵌在今天的卡斯泰利街巷之间。隔着围护观察现有街面与坑内遗迹的高差，出土展品可接着去哈莱帕看。"
       },
       "en": {
         "name": "Kydonia Excavations at Kastelli",
         "visit": "Climb into Kastelli and look for the excavation area from Kanevaro Street to see how closely it sits beside the modern lanes.",
-        "background": "The excavation sits among the present-day lanes of Kastelli. From outside the barrier, compare modern street level with the remains below. For exhibits, continue to Halepa.",
-        "tip": "View the excavation from outside the barrier on Kanevaro Street. Add the Archaeological Museum in Halepa for the finds.",
-        "tagline": "Ancient Kydonia below the present street level"
+        "background": "The excavation sits among the present-day lanes of Kastelli. From outside the barrier, compare modern street level with the remains below. For exhibits, continue to Halepa."
       },
       "el": {
         "name": "Ανασκαφές Κυδωνίας στο Καστέλι",
         "visit": "Ανεβείτε στο Καστέλι και δείτε τον χώρο των ανασκαφών από την οδό Κανεβάρο, δίπλα στα σημερινά στενά.",
-        "background": "Η ανασκαφή βρίσκεται ανάμεσα στα σημερινά στενά του Καστελιού. Από τον περίβολο συγκρίνετε το επίπεδο του δρόμου με τα ερείπια. Δείτε τα εκθέματα στη Χαλέπα.",
-        "tip": "Δείτε την ανασκαφή πίσω από την περίφραξη στην Κανεβάρο. Για τα ευρήματα προσθέστε το Αρχαιολογικό Μουσείο στη Χαλέπα.",
-        "tagline": "Η αρχαία Κυδωνία κάτω από το σημερινό επίπεδο του δρόμου"
+        "background": "Η ανασκαφή βρίσκεται ανάμεσα στα σημερινά στενά του Καστελιού. Από τον περίβολο συγκρίνετε το επίπεδο του δρόμου με τα ερείπια. Δείτε τα εκθέματα στη Χαλέπα."
       },
       "de": {
         "name": "Ausgrabungen von Kydonia in Kastelli",
         "visit": "Gehen Sie nach Kastelli hinauf. Von der Kanevaro-Straße sehen Sie, wie dicht die Grabung an den heutigen Gassen liegt.",
-        "background": "Die Grabung liegt mitten in den heutigen Gassen von Kastelli. Vergleichen Sie hinter der Absperrung Straßenniveau und Ruinen. Die Ausstellung liegt in Halepa.",
-        "tip": "Sehen Sie die Grabung hinter der Absperrung an der Kanevaro-Straße. Für die Funde empfiehlt sich das Museum in Halepa.",
-        "tagline": "Das antike Kydonia unter dem heutigen Straßenniveau"
+        "background": "Die Grabung liegt mitten in den heutigen Gassen von Kastelli. Vergleichen Sie hinter der Absperrung Straßenniveau und Ruinen. Die Ausstellung liegt in Halepa."
       },
       "fr": {
         "name": "Fouilles de Kydonia à Kastelli",
         "visit": "Montez à Kastelli et repérez les fouilles depuis la rue Kanevaro pour voir combien elles sont proches des ruelles actuelles.",
-        "background": "Les fouilles sont au cœur du quartier actuel de Kastelli. Derrière la clôture, comparez le niveau de la rue et les vestiges en contrebas. Les collections sont à Halepa.",
-        "tip": "Observez les fouilles derrière la clôture rue Kanevaro. Ajoutez le musée de Halepa pour voir les objets découverts.",
-        "tagline": "La Kydonia antique sous le niveau de la rue actuelle"
+        "background": "Les fouilles sont au cœur du quartier actuel de Kastelli. Derrière la clôture, comparez le niveau de la rue et les vestiges en contrebas. Les collections sont à Halepa."
       }
     }
   },
@@ -847,37 +647,27 @@
       "zh": {
         "name": "圣使徒海湾",
         "visit": "沿海岬步道比较两侧小海湾，再选一处停留。想拍出弧形岸线，就从岬角把镜头转向沙滩。",
-        "background": "海岬将相邻海湾分开，同一天两侧的风浪也可能不同。先从岸上步道比较，再选下沙滩的位置。",
-        "tip": "同一海岬两侧都有停留点。从步道上比较浪况，再选一侧下到沙滩。",
-        "tagline": "沿海岬步道比较相邻的小海湾"
+        "background": "海岬将相邻海湾分开，同一天两侧的风浪也可能不同。先从岸上步道比较，再选下沙滩的位置。"
       },
       "en": {
         "name": "Agioi Apostoloi Beach",
         "visit": "Take the headland paths to compare the coves before choosing a spot. Turn the camera toward the sand from the headland to capture the curve of the shore.",
-        "background": "The headland separates neighbouring coves, with different exposure to waves. Compare the shore from the paths before heading down.",
-        "tip": "There are stopping points on both sides of the headland. Compare wave conditions from the path before choosing a beach.",
-        "tagline": "Neighbouring coves seen from a headland path"
+        "background": "The headland separates neighbouring coves, with different exposure to waves. Compare the shore from the paths before heading down."
       },
       "el": {
         "name": "Παραλία Αγίων Αποστόλων",
         "visit": "Περπατήστε στα μονοπάτια του ακρωτηρίου για να συγκρίνετε τους όρμους. Από την άκρη στρέψτε τη μηχανή προς την καμπύλη της άμμου.",
-        "background": "Το ακρωτήριο χωρίζει γειτονικούς όρμους με διαφορετική έκθεση στον κυματισμό. Συγκρίνετε την ακτή από τα μονοπάτια πριν κατεβείτε.",
-        "tip": "Υπάρχουν σημεία στάσης και στις δύο πλευρές. Συγκρίνετε τον κυματισμό από το μονοπάτι πριν διαλέξετε αμμουδιά.",
-        "tagline": "Γειτονικοί όρμοι από το μονοπάτι του ακρωτηρίου"
+        "background": "Το ακρωτήριο χωρίζει γειτονικούς όρμους με διαφορετική έκθεση στον κυματισμό. Συγκρίνετε την ακτή από τα μονοπάτια πριν κατεβείτε."
       },
       "de": {
         "name": "Strand Agioi Apostoloi",
         "visit": "Vergleichen Sie die Buchten auf den Wegen der Landzunge. Von dort lässt sich der Bogen des Sandstrands gut fotografieren.",
-        "background": "Die Landzunge trennt benachbarte Buchten mit unterschiedlichem Seegang. Vergleichen Sie die Ufer vom Weg aus, bevor Sie hinuntergehen.",
-        "tip": "Auf beiden Seiten der Landzunge gibt es Haltepunkte. Vergleichen Sie vom Weg den Seegang, bevor Sie hinuntergehen.",
-        "tagline": "Benachbarte Buchten am Weg über die Landzunge"
+        "background": "Die Landzunge trennt benachbarte Buchten mit unterschiedlichem Seegang. Vergleichen Sie die Ufer vom Weg aus, bevor Sie hinuntergehen."
       },
       "fr": {
         "name": "Plage d’Agioi Apostoloi",
         "visit": "Comparez les criques depuis les sentiers du cap, puis choisissez où vous poser. Depuis la pointe, cadrez la courbe du sable.",
-        "background": "Le cap sépare des criques différemment exposées à la houle. Comparez les rivages depuis les sentiers avant de descendre.",
-        "tip": "On peut s’arrêter des deux côtés du cap. Comparez la houle depuis le sentier avant de choisir une plage.",
-        "tagline": "Des criques voisines depuis le sentier du cap"
+        "background": "Le cap sépare des criques différemment exposées à la houle. Comparez les rivages depuis les sentiers avant de descendre."
       }
     }
   },
@@ -889,37 +679,27 @@
       "zh": {
         "name": "克里西阿克蒂金沙滩",
         "visit": "沿金沙滩的开阔岸线散步，想把海湾和沙滩都拍进去，就走到沙滩一端沿岸取景。",
-        "background": "这片金沙滩的岸线开阔，适合沿水边散步。与圣使徒海湾串游时把两处分别收藏为地图目的地。",
-        "tip": "从哈尼亚往西可乘市区公交到金沙滩。与圣使徒海湾串游时，把两处分别收藏。",
-        "tagline": "哈尼亚西侧适合沿水边散步的沙岸"
+        "background": "这片金沙滩的岸线开阔，适合沿水边散步。与圣使徒海湾串游时把两处分别收藏为地图目的地。"
       },
       "en": {
         "name": "Chrissi Akti Beach",
         "visit": "Walk the open length of the sandy beach. From either end, shoot along the shoreline to include both the bay and the sand.",
-        "background": "This open golden shore works well for a walk along the water. When combining it with Agioi Apostoloi, save the two map pins separately.",
-        "tip": "Take a westbound city bus from Chania. Save separate map pins if also visiting Agioi Apostoloi.",
-        "tagline": "An open sandy shore west of Chania"
+        "background": "This open golden shore works well for a walk along the water. When combining it with Agioi Apostoloi, save the two map pins separately."
       },
       "el": {
         "name": "Παραλία Χρυσή Ακτή",
         "visit": "Περπατήστε κατά μήκος της ανοιχτής αμμουδιάς. Από τη μία άκρη φωτογραφίστε κατά μήκος της ακτής για να χωρέσουν όρμος και άμμος.",
-        "background": "Η ανοιχτή χρυσή αμμουδιά προσφέρεται για βόλτα δίπλα στο νερό. Αν συνεχίσετε στους Αγίους Αποστόλους, αποθηκεύστε χωριστά τα δύο σημεία.",
-        "tip": "Πάρτε αστικό λεωφορείο από τα Χανιά προς τα δυτικά. Αποθηκεύστε χωριστό σημείο για τους Αγίους Αποστόλους.",
-        "tagline": "Ανοιχτή αμμουδιά δυτικά των Χανίων"
+        "background": "Η ανοιχτή χρυσή αμμουδιά προσφέρεται για βόλτα δίπλα στο νερό. Αν συνεχίσετε στους Αγίους Αποστόλους, αποθηκεύστε χωριστά τα δύο σημεία."
       },
       "de": {
         "name": "Strand Chrissi Akti",
         "visit": "Gehen Sie den offenen Sandstrand entlang. Fotografieren Sie von einem Ende längs der Küste, um Bucht und Sand zusammen zu erfassen.",
-        "background": "Der offene Goldstrand lädt zum Spaziergang am Wasser ein. Speichern Sie beide Kartenpunkte getrennt, wenn Sie auch Agioi Apostoloi besuchen.",
-        "tip": "Nehmen Sie ab Chania einen Stadtbus nach Westen. Speichern Sie Agioi Apostoloi als eigenen Kartenpunkt.",
-        "tagline": "Offener Sandstrand westlich von Chania"
+        "background": "Der offene Goldstrand lädt zum Spaziergang am Wasser ein. Speichern Sie beide Kartenpunkte getrennt, wenn Sie auch Agioi Apostoloi besuchen."
       },
       "fr": {
         "name": "Plage de Chrissi Akti",
         "visit": "Longez cette plage de sable dégagée. Depuis une extrémité, cadrez dans l’axe du rivage pour réunir baie et sable.",
-        "background": "Ce rivage de sable doré se prête à la promenade au bord de l’eau. Si vous ajoutez Agioi Apostoloi, enregistrez deux repères distincts.",
-        "tip": "Prenez un bus urbain vers l’ouest depuis La Canée. Enregistrez Agioi Apostoloi séparément.",
-        "tagline": "Un rivage sablonneux ouvert à l’ouest de La Canée"
+        "background": "Ce rivage de sable doré se prête à la promenade au bord de l’eau. Si vous ajoutez Agioi Apostoloi, enregistrez deux repères distincts."
       }
     }
   },
@@ -931,37 +711,27 @@
       "zh": {
         "name": "卡拉萨斯海滩",
         "visit": "从沙滩上找近岸小岛作构图参照。离开沙滩回哈尼亚前，可把同半岛的斯塔夫罗斯排进同一天。",
-        "background": "近岸小岛是辨认海湾的地标，在沙滩就能把它和岸线拍在一起。下水前先看风浪和旗号。",
-        "tip": "卡拉萨斯可搭哈尼亚市区公交。先在陆地找小岛的拍摄角度，下水再看当天风浪。",
-        "tagline": "沙滩与近岸小岛同框的海湾"
+        "background": "近岸小岛是辨认海湾的地标，在沙滩就能把它和岸线拍在一起。下水前先看风浪和旗号。"
       },
       "en": {
         "name": "Kalathas Beach",
         "visit": "Use the offshore islet as a reference in your beach photos. Before returning to Chania, consider continuing to Stavros on the same peninsula.",
-        "background": "The offshore islet identifies the bay and fits in the same shot as the shoreline. Check conditions and beach flags before swimming.",
-        "tip": "Kalathas is served by Chania city buses. Find an angle on the islet from shore and check wave conditions before swimming.",
-        "tagline": "A sandy bay with an offshore islet"
+        "background": "The offshore islet identifies the bay and fits in the same shot as the shoreline. Check conditions and beach flags before swimming."
       },
       "el": {
         "name": "Παραλία Καλαθά",
         "visit": "Χρησιμοποιήστε τη νησίδα ως σημείο αναφοράς στις φωτογραφίες. Πριν επιστρέψετε στα Χανιά, μπορείτε να συνεχίσετε στον Σταυρό της ίδιας χερσονήσου.",
-        "background": "Η νησίδα χαρακτηρίζει τον όρμο και χωρά στο ίδιο κάδρο με την ακτή. Ελέγξτε θάλασσα και σημαίες πριν κολυμπήσετε.",
-        "tip": "Ο Καλαθάς εξυπηρετείται με αστικό λεωφορείο. Βρείτε γωνία για τη νησίδα από την ακτή και ελέγξτε τον κυματισμό.",
-        "tagline": "Αμμουδερός όρμος με μικρή νησίδα"
+        "background": "Η νησίδα χαρακτηρίζει τον όρμο και χωρά στο ίδιο κάδρο με την ακτή. Ελέγξτε θάλασσα και σημαίες πριν κολυμπήσετε."
       },
       "de": {
         "name": "Strand Kalathas",
         "visit": "Die kleine Insel vor der Küste eignet sich als Bezugspunkt fürs Foto. Vor der Rückfahrt nach Chania bietet sich Stavros auf derselben Halbinsel an.",
-        "background": "Das Inselchen kennzeichnet die Bucht und passt mit dem Ufer ins gleiche Foto. Prüfen Sie Seegang und Flaggen vor dem Baden.",
-        "tip": "Kalathas ist mit dem Stadtbus erreichbar. Suchen Sie am Ufer ein Motiv mit Insel und prüfen Sie vor dem Baden den Seegang.",
-        "tagline": "Sandbucht mit vorgelagertem Inselchen"
+        "background": "Das Inselchen kennzeichnet die Bucht und passt mit dem Ufer ins gleiche Foto. Prüfen Sie Seegang und Flaggen vor dem Baden."
       },
       "fr": {
         "name": "Plage de Kalathas",
         "visit": "Prenez l’îlot au large comme repère pour vos photos. Avant de rentrer à La Canée, vous pouvez poursuivre vers Stavros, sur la même péninsule.",
-        "background": "L’îlot caractérise la baie et tient dans le même cadre que le rivage. Vérifiez l’état de la mer et les drapeaux avant la baignade.",
-        "tip": "Le bus urbain dessert Kalathas. Cadrez l’îlot depuis le rivage et vérifiez les vagues avant la baignade.",
-        "tagline": "Une baie de sable avec un îlot au large"
+        "background": "L’îlot caractérise la baie et tient dans le même cadre que le rivage. Vérifiez l’état de la mer et les drapeaux avant la baignade."
       }
     }
   },
@@ -973,37 +743,27 @@
       "zh": {
         "name": "斯塔夫罗斯海滩",
         "visit": "在沙滩上向内湾看，山体紧贴水面。沿湾换个角度，把浅水、沙岸和岩山放在同一张照片里。",
-        "background": "内湾贴近陡峭山脚，沙岸与巨大的岩面相对。去村内用餐用村名导航，去主海滩跟本页地点。",
-        "tip": "坐市区公交或自驾到斯塔夫罗斯。想拍山脚内湾，目的地选主沙滩。",
-        "tagline": "阿克罗蒂里山脚下的内湾"
+        "background": "内湾贴近陡峭山脚，沙岸与巨大的岩面相对。去村内用餐用村名导航，去主海滩跟本页地点。"
       },
       "en": {
         "name": "Stavros Beach",
         "visit": "Look into the bay from the sand, where the mountain rises close to the water. Change position along the bay to frame the shallows, sand and rock together.",
-        "background": "The inner bay sits below the steep mountain, with sand facing a massive rock slope. Navigate to the village for food and use this pin for the main beach.",
-        "tip": "Reach Stavros by city bus or car. Set the main beach as the destination for photos of the bay beneath the mountain.",
-        "tagline": "A bay beneath an Akrotiri mountain"
+        "background": "The inner bay sits below the steep mountain, with sand facing a massive rock slope. Navigate to the village for food and use this pin for the main beach."
       },
       "el": {
         "name": "Παραλία Σταυρού",
         "visit": "Κοιτάξτε από την άμμο προς τον όρμο, όπου το βουνό υψώνεται δίπλα στο νερό. Αλλάξτε γωνία για να βάλετε ρηχά, άμμο και βράχο στο ίδιο κάδρο.",
-        "background": "Ο εσωτερικός όρμος βρίσκεται κάτω από απότομο βουνό, με άμμο απέναντι από τον βράχο. Για φαγητό βάλτε το χωριό και για την παραλία χρησιμοποιήστε το σημείο της σελίδας.",
-        "tip": "Πηγαίνετε στον Σταυρό με αστικό λεωφορείο ή αυτοκίνητο. Για φωτογραφίες του όρμου κάτω από το βουνό, επιλέξτε την κύρια παραλία.",
-        "tagline": "Όρμος κάτω από βουνό του Ακρωτηρίου"
+        "background": "Ο εσωτερικός όρμος βρίσκεται κάτω από απότομο βουνό, με άμμο απέναντι από τον βράχο. Για φαγητό βάλτε το χωριό και για την παραλία χρησιμοποιήστε το σημείο της σελίδας."
       },
       "de": {
         "name": "Strand Stavros",
         "visit": "Vom Sand aus rückt der Berg dicht ans Wasser. Wechseln Sie den Standort am Ufer, um seichtes Wasser, Sand und Fels gemeinsam zu fotografieren.",
-        "background": "Die innere Bucht liegt am steilen Bergfuß. Für Essen suchen Sie das Dorf, für den Hauptstrand verwenden Sie diesen Kartenpunkt.",
-        "tip": "Fahren Sie mit dem Stadtbus oder Auto. Für das Motiv der Bucht am Berg wählen Sie den Hauptstrand als Ziel.",
-        "tagline": "Bucht unter einem Berg am Akrotiri"
+        "background": "Die innere Bucht liegt am steilen Bergfuß. Für Essen suchen Sie das Dorf, für den Hauptstrand verwenden Sie diesen Kartenpunkt."
       },
       "fr": {
         "name": "Plage de Stavros",
         "visit": "Depuis le sable, regardez la montagne qui se dresse au bord de l’eau. Changez d’angle pour cadrer dans la même image les hauts-fonds, le sable et le rocher.",
-        "background": "La baie intérieure est au pied d’une montagne escarpée. Programmez le village pour les repas et utilisez ce repère pour la plage principale.",
-        "tip": "Venez en bus urbain ou en voiture. Pour photographier la baie au pied de la montagne, programmez la plage principale.",
-        "tagline": "Une baie au pied d’une montagne d’Akrotiri"
+        "background": "La baie intérieure est au pied d’une montagne escarpée. Programmez le village pour les repas et utilisez ce repère pour la plage principale."
       }
     }
   },
@@ -1015,37 +775,27 @@
       "zh": {
         "name": "塞坦利马尼亚海湾",
         "visit": "先从上方看狭长海湾。到沙滩要走陡峭岩径，带防滑鞋，坡面湿滑时留在上方观景。",
-        "background": "狭长海湾夹在两道岩壁间，从上方也能看清水道的弯折。同行有小孩或不便走陡坡时，可安排为观景停留。",
-        "tip": "穿防滑鞋并带水。只想看狭湾轮廓，可在上方观景，不必下到陡峭岸边。",
-        "tagline": "从岩壁上方俯瞰狭长海湾"
+        "background": "狭长海湾夹在两道岩壁间，从上方也能看清水道的弯折。同行有小孩或不便走陡坡时，可安排为观景停留。"
       },
       "en": {
         "name": "Seitan Limania",
         "visit": "See the narrow inlet from above first. The beach descent is steep and rocky, so bring grippy shoes and stay above when the slope is slippery.",
-        "background": "The narrow inlet bends between rock walls and reads clearly from above. Make it a viewpoint stop if travelling with children or anyone uncomfortable on steep slopes.",
-        "tip": "Wear grippy shoes and carry water. For the outline of the inlet, stay at the upper viewpoint and skip the steep descent.",
-        "tagline": "A narrow inlet viewed from above the cliffs"
+        "background": "The narrow inlet bends between rock walls and reads clearly from above. Make it a viewpoint stop if travelling with children or anyone uncomfortable on steep slopes."
       },
       "el": {
         "name": "Σεϊτάν Λιμάνια",
         "visit": "Δείτε πρώτα τον στενό όρμο από ψηλά. Η κατάβαση είναι απότομη και βραχώδης. Φορέστε παπούτσια με πρόσφυση και μείνετε ψηλά αν γλιστράει.",
-        "background": "Ο στενός όρμος στρίβει ανάμεσα στα βράχια και φαίνεται καθαρά από ψηλά. Με παιδιά ή δυσκολία στην απότομη πλαγιά, προτιμήστε στάση με θέα.",
-        "tip": "Φορέστε αντιολισθητικά παπούτσια και πάρτε νερό. Για το περίγραμμα του όρμου μείνετε ψηλά και αποφύγετε την απότομη κατάβαση.",
-        "tagline": "Στενός όρμος από ψηλά στα βράχια"
+        "background": "Ο στενός όρμος στρίβει ανάμεσα στα βράχια και φαίνεται καθαρά από ψηλά. Με παιδιά ή δυσκολία στην απότομη πλαγιά, προτιμήστε στάση με θέα."
       },
       "de": {
         "name": "Bucht Seitan Limania",
         "visit": "Sehen Sie die enge Bucht zuerst von oben. Der Abstieg ist steil und felsig. Tragen Sie Schuhe mit Profil und bleiben Sie bei rutschigem Hang oben.",
-        "background": "Die schmale Bucht windet sich zwischen Felswänden und ist von oben gut zu sehen. Mit Kindern oder bei Schwierigkeiten am Steilhang bietet sich ein Aussichtsstopp an.",
-        "tip": "Nehmen Sie Wasser und Schuhe mit Profil mit. Für die Kontur der Bucht reicht der obere Aussichtspunkt ohne steilen Abstieg.",
-        "tagline": "Schmale Bucht mit Blick von oberhalb der Felsen"
+        "background": "Die schmale Bucht windet sich zwischen Felswänden und ist von oben gut zu sehen. Mit Kindern oder bei Schwierigkeiten am Steilhang bietet sich ein Aussichtsstopp an."
       },
       "fr": {
         "name": "Crique de Seitan Limania",
         "visit": "Admirez d’abord la crique étroite d’en haut. La descente est raide et rocheuse. Portez des chaussures adhérentes et restez en hauteur si le sentier glisse.",
-        "background": "La crique étroite serpente entre les parois et se lit bien d’en haut. Avec des enfants ou des personnes peu à l’aise en pente, prévoyez un arrêt au belvédère.",
-        "tip": "Portez des chaussures adhérentes et emportez de l’eau. Pour voir la forme de la crique, restez au belvédère et évitez la descente raide.",
-        "tagline": "Une crique étroite vue du haut des rochers"
+        "background": "La crique étroite serpente entre les parois et se lit bien d’en haut. Avec des enfants ou des personnes peu à l’aise en pente, prévoyez un arrêt au belvédère."
       }
     }
   },
@@ -1057,37 +807,27 @@
       "zh": {
         "name": "马拉蒂海滩",
         "visit": "沿海湾在沙滩与小码头之间走一圈，面向苏达湾取景。用餐可安排在停留结束后，少走一趟回头路。",
-        "background": "这处海滨面向苏达湾，小码头是沿岸步行的自然折返点。想拍海湾层次，可从沙滩朝水面和远岸取景。",
-        "tip": "马拉蒂可坐市区公交或自驾。沿沙滩走到小码头再折返，回程公交先查末班。",
-        "tagline": "面向苏达湾的沙滩与小码头"
+        "background": "这处海滨面向苏达湾，小码头是沿岸步行的自然折返点。想拍海湾层次，可从沙滩朝水面和远岸取景。"
       },
       "en": {
         "name": "Marathi Beach",
         "visit": "Walk between the sand and the small pier and frame the view toward Souda Bay. Finish with a meal by the beach to avoid retracing your route.",
-        "background": "The waterfront faces Souda Bay, with the small pier as a natural turnaround. From the sand, frame both the water and the distant shore.",
-        "tip": "Come by city bus or car. Walk to the small pier and turn back. Check the last bus before starting if you rely on it.",
-        "tagline": "A beach and small pier looking across Souda Bay"
+        "background": "The waterfront faces Souda Bay, with the small pier as a natural turnaround. From the sand, frame both the water and the distant shore."
       },
       "el": {
         "name": "Παραλία Μαραθίου",
         "visit": "Περπατήστε ανάμεσα στην άμμο και τη μικρή προβλήτα και φωτογραφίστε προς τον κόλπο της Σούδας. Κλείστε τη στάση με φαγητό δίπλα στην παραλία.",
-        "background": "Η ακτή βλέπει στον κόλπο της Σούδας. Η μικρή προβλήτα είναι φυσικό σημείο επιστροφής. Από την άμμο βάλτε στο κάδρο το νερό και την απέναντι ακτή.",
-        "tip": "Ελάτε με αστικό λεωφορείο ή αυτοκίνητο. Περπατήστε ως τη μικρή προβλήτα και επιστρέψτε. Ελέγξτε εγκαίρως το τελευταίο λεωφορείο.",
-        "tagline": "Αμμουδιά και μικρή προβλήτα προς τη Σούδα"
+        "background": "Η ακτή βλέπει στον κόλπο της Σούδας. Η μικρή προβλήτα είναι φυσικό σημείο επιστροφής. Από την άμμο βάλτε στο κάδρο το νερό και την απέναντι ακτή."
       },
       "de": {
         "name": "Strand Marathi",
         "visit": "Gehen Sie zwischen Sandstrand und kleinem Anleger entlang und fotografieren Sie Richtung Souda-Bucht. Essen Sie zum Abschluss am Strand, um Wege zu sparen.",
-        "background": "Der Strand blickt zur Souda-Bucht. Der kleine Anleger ist ein guter Wendepunkt. Vom Sand passen Wasser und fernes Ufer ins Bild.",
-        "tip": "Kommen Sie mit Stadtbus oder Auto. Gehen Sie bis zum kleinen Anleger und zurück. Prüfen Sie vorher die letzte Busfahrt.",
-        "tagline": "Strand und kleiner Anleger mit Blick auf die Souda-Bucht"
+        "background": "Der Strand blickt zur Souda-Bucht. Der kleine Anleger ist ein guter Wendepunkt. Vom Sand passen Wasser und fernes Ufer ins Bild."
       },
       "fr": {
         "name": "Plage de Marathi",
         "visit": "Marchez entre le sable et le petit quai, face à la baie de Souda. Terminez par un repas au bord de la plage pour éviter un aller-retour.",
-        "background": "Le rivage donne sur la baie de Souda. Le petit quai marque un bon point de demi-tour. Depuis le sable, cadrez l’eau et la rive au loin.",
-        "tip": "Venez en bus urbain ou en voiture. Marchez jusqu’au petit quai puis revenez. Vérifiez d’abord le dernier bus si vous l’utilisez.",
-        "tagline": "Une plage et un petit quai face à la baie de Souda"
+        "background": "Le rivage donne sur la baie de Souda. Le petit quai marque un bon point de demi-tour. Depuis le sable, cadrez l’eau et la rive au loin."
       }
     }
   },
@@ -1099,37 +839,27 @@
       "zh": {
         "name": "阿吉亚特里亚达修道院",
         "visit": "穿过石门进入庭院，先看教堂正面，再从庭院一侧观察回廊和建筑的对称关系。",
-        "background": "石门后的庭院围绕教堂组织，回廊与中央建筑的对称关系适合从侧边看。这里是宗教场所，入内注意着装。",
-        "tip": "进修道院穿遮肩的上衣和过膝衣物。把庭院与教堂排成一站，再前往半岛北面的修道院。",
-        "tagline": "石门之后的庭院、教堂与回廊"
+        "background": "石门后的庭院围绕教堂组织，回廊与中央建筑的对称关系适合从侧边看。这里是宗教场所，入内注意着装。"
       },
       "en": {
         "name": "Agia Triada Tzagarolon Monastery",
         "visit": "Enter the courtyard through the stone gateway, see the church front first and then use the side of the courtyard to study the symmetry of the buildings.",
-        "background": "Behind the gateway, the courtyard is arranged around the church. Compare the galleries and central facade from one side. Dress respectfully when visiting.",
-        "tip": "Cover shoulders and knees inside the monastery. Visit the courtyard and church as one stop before continuing north.",
-        "tagline": "A courtyard, church and galleries beyond the stone gate"
+        "background": "Behind the gateway, the courtyard is arranged around the church. Compare the galleries and central facade from one side. Dress respectfully when visiting."
       },
       "el": {
         "name": "Μονή Αγίας Τριάδας Τζαγκαρόλων",
         "visit": "Περάστε την πέτρινη πύλη προς την αυλή. Δείτε την πρόσοψη του ναού και παρατηρήστε τη συμμετρία από το πλάι.",
-        "background": "Πίσω από την πύλη η αυλή οργανώνεται γύρω από τον ναό. Συγκρίνετε τις στοές και την πρόσοψη από το πλάι. Ντυθείτε ευπρεπώς για την επίσκεψη.",
-        "tip": "Καλύψτε ώμους και γόνατα στη μονή. Δείτε την αυλή και τον ναό ως μία στάση πριν συνεχίσετε βόρεια.",
-        "tagline": "Αυλή, ναός και στοές πίσω από την πέτρινη πύλη"
+        "background": "Πίσω από την πύλη η αυλή οργανώνεται γύρω από τον ναό. Συγκρίνετε τις στοές και την πρόσοψη από το πλάι. Ντυθείτε ευπρεπώς για την επίσκεψη."
       },
       "de": {
         "name": "Kloster Agia Triada Tzagarolon",
         "visit": "Gehen Sie durch das Steintor in den Hof. Sehen Sie zuerst die Kirchenfront und danach von der Seite die Symmetrie der Anlage.",
-        "background": "Hinter dem Tor gruppiert sich der Hof um die Kirche. Vergleichen Sie Arkaden und Fassade von der Seite. Achten Sie auf angemessene Kleidung.",
-        "tip": "Bedecken Sie im Kloster Schultern und Knie. Besuchen Sie Hof und Kirche als eine Station vor der Weiterfahrt nach Norden.",
-        "tagline": "Hof, Kirche und Arkaden hinter dem Steintor"
+        "background": "Hinter dem Tor gruppiert sich der Hof um die Kirche. Vergleichen Sie Arkaden und Fassade von der Seite. Achten Sie auf angemessene Kleidung."
       },
       "fr": {
         "name": "Monastère d’Agia Triada Tzagarolon",
         "visit": "Franchissez le portail de pierre, voyez d’abord la façade de l’église, puis observez la symétrie des bâtiments depuis un côté de la cour.",
-        "background": "Derrière le portail, la cour s’organise autour de l’église. Observez les galeries et la façade de côté. Portez une tenue respectueuse.",
-        "tip": "Couvrez épaules et genoux au monastère. Visitez la cour et l’église en une étape avant de poursuivre vers le nord.",
-        "tagline": "Cour, église et galeries derrière le portail de pierre"
+        "background": "Derrière le portail, la cour s’organise autour de l’église. Observez les galeries et la façade de côté. Portez une tenue respectueuse."
       }
     }
   },
@@ -1141,37 +871,27 @@
       "zh": {
         "name": "古韦尔内托修道院",
         "visit": "先在修道院入口看堡垒式外墙。另打算走往卡托利科时，把峡谷往返和回程上坡单独留出时间。",
-        "background": "修道院外墙厚重，近看像一座小型堡垒。只参观建筑与继续下峡谷是两段行程，后者需另留往返时间。",
-        "tip": "只看修道院外观和下峡谷是不同的行程。打算继续去卡托利科时，先确认入口开放并预留爬坡回程。",
-        "tagline": "从堡垒式修道院走向峡谷入口"
+        "background": "修道院外墙厚重，近看像一座小型堡垒。只参观建筑与继续下峡谷是两段行程，后者需另留往返时间。"
       },
       "en": {
         "name": "Gouverneto Monastery",
         "visit": "Start with the fortress-like enclosure by the entrance. If you also plan to hike to Katholiko, allow separate time for the ravine and the uphill return.",
-        "background": "The thick walls make the monastery look like a small fortress. Visiting the buildings and descending into the gorge are separate outings. Allow extra return time for the latter.",
-        "tip": "The monastery exterior and the gorge are separate outings. If continuing to Katholiko, check entrance access and allow time for the uphill return.",
-        "tagline": "A fortress-like monastery at the start of the gorge walk"
+        "background": "The thick walls make the monastery look like a small fortress. Visiting the buildings and descending into the gorge are separate outings. Allow extra return time for the latter."
       },
       "el": {
         "name": "Μονή Γουβερνέτου",
         "visit": "Δείτε πρώτα τον οχυρωματικό περίβολο στην είσοδο. Αν συνεχίσετε προς το Καθολικό, υπολογίστε χωριστό χρόνο για το φαράγγι και την ανηφορική επιστροφή.",
-        "background": "Τα χοντρά τείχη θυμίζουν μικρό φρούριο. Η επίσκεψη στα κτίρια και η κατάβαση στο φαράγγι είναι χωριστές διαδρομές. Υπολογίστε χρόνο επιστροφής.",
-        "tip": "Το εξωτερικό της μονής και το φαράγγι είναι διαφορετικές διαδρομές. Για το Καθολικό, ελέγξτε την πρόσβαση και αφήστε χρόνο για την ανηφορική επιστροφή.",
-        "tagline": "Οχυρωμένη μονή στην αρχή της διαδρομής του φαραγγιού"
+        "background": "Τα χοντρά τείχη θυμίζουν μικρό φρούριο. Η επίσκεψη στα κτίρια και η κατάβαση στο φαράγγι είναι χωριστές διαδρομές. Υπολογίστε χρόνο επιστροφής."
       },
       "de": {
         "name": "Kloster Gouverneto",
         "visit": "Sehen Sie am Eingang zuerst die wehrhafte Umfassungsmauer. Planen Sie für Katholiko zusätzlich Zeit für die Schlucht und den Rückanstieg ein.",
-        "background": "Die dicken Mauern lassen das Kloster wie eine kleine Festung wirken. Klosterbesuch und Abstieg in die Schlucht sind eigene Unternehmungen. Planen Sie den Rückweg ein.",
-        "tip": "Klosterfassade und Schlucht sind getrennte Unternehmungen. Prüfen Sie für Katholiko den Zugang und planen Sie den Rückanstieg ein.",
-        "tagline": "Wehrhaftes Kloster am Einstieg zur Schlucht"
+        "background": "Die dicken Mauern lassen das Kloster wie eine kleine Festung wirken. Klosterbesuch und Abstieg in die Schlucht sind eigene Unternehmungen. Planen Sie den Rückweg ein."
       },
       "fr": {
         "name": "Monastère de Gouverneto",
         "visit": "Observez d’abord l’enceinte fortifiée à l’entrée. Si vous continuez vers Katholiko, prévoyez du temps pour le ravin et la remontée.",
-        "background": "Les murs épais donnent au monastère l’allure d’un petit fort. La visite des bâtiments et la descente dans le ravin sont deux sorties. Prévoyez du temps pour remonter.",
-        "tip": "L’extérieur du monastère et le ravin sont deux sorties. Pour Katholiko, vérifiez l’accès et prévoyez du temps pour la remontée.",
-        "tagline": "Un monastère fortifié au départ du ravin"
+        "background": "Les murs épais donnent au monastère l’allure d’un petit fort. La visite des bâtiments et la descente dans le ravin sont deux sorties. Prévoyez du temps pour remonter."
       }
     }
   },
@@ -1183,37 +903,27 @@
       "zh": {
         "name": "卡托利科修道院遗址",
         "visit": "从古韦尔内托一带沿山径下行，看石桥与修道院遗址如何跨在峡谷两侧。带水并为原路上坡留体力。",
-        "background": "石桥和遗址依着峡谷两侧建造，从稳固路面就能观察拱券如何跨过沟谷。回程是上坡，留足水和体力。",
-        "tip": "开车导航到古韦尔内托修道院。从步道口开始步行，把返程上坡算入总时间。",
-        "tagline": "沿山径走到峡谷间的石桥与遗址"
+        "background": "石桥和遗址依着峡谷两侧建造，从稳固路面就能观察拱券如何跨过沟谷。回程是上坡，留足水和体力。"
       },
       "en": {
         "name": "Katholiko Monastery Ruins",
         "visit": "Descend from the Gouverneto area to see how the stone bridge and monastery ruins span the ravine. Bring water and save energy for the uphill return.",
-        "background": "The bridge and ruins follow both sides of the ravine. Observe the arch from stable ground and save water and energy for the uphill return.",
-        "tip": "Drive to Gouverneto Monastery. Start walking at the trailhead and budget time for the uphill return.",
-        "tagline": "A trail to a stone bridge and ruins in the ravine"
+        "background": "The bridge and ruins follow both sides of the ravine. Observe the arch from stable ground and save water and energy for the uphill return."
       },
       "el": {
         "name": "Μονή Καθολικού",
         "visit": "Κατεβείτε από την περιοχή του Γουβερνέτου για να δείτε την πέτρινη γέφυρα και τα ερείπια στις δύο πλευρές του φαραγγιού. Πάρτε νερό για την επιστροφή στην ανηφόρα.",
-        "background": "Η γέφυρα και τα ερείπια ακολουθούν τις πλευρές του φαραγγιού. Δείτε την καμάρα από σταθερό έδαφος και κρατήστε νερό και δυνάμεις για την ανηφόρα.",
-        "tip": "Οδηγήστε στη Μονή Γουβερνέτου. Ξεκινήστε με τα πόδια από την αρχή του μονοπατιού και υπολογίστε την ανηφορική επιστροφή.",
-        "tagline": "Μονοπάτι ως την πέτρινη γέφυρα και τα ερείπια του φαραγγιού"
+        "background": "Η γέφυρα και τα ερείπια ακολουθούν τις πλευρές του φαραγγιού. Δείτε την καμάρα από σταθερό έδαφος και κρατήστε νερό και δυνάμεις για την ανηφόρα."
       },
       "de": {
         "name": "Klosterruine Katholiko",
         "visit": "Steigen Sie von Gouverneto hinunter und sehen Sie, wie Steinbrücke und Klosterruine die Schlucht überspannen. Nehmen Sie Wasser mit und sparen Sie Kraft für den Rückanstieg.",
-        "background": "Brücke und Ruinen folgen beiden Seiten der Schlucht. Betrachten Sie den Bogen von festem Untergrund und sparen Sie Wasser und Kraft für den Aufstieg.",
-        "tip": "Fahren Sie zum Kloster Gouverneto. Starten Sie am Wanderweg und planen Sie den Rückanstieg ein.",
-        "tagline": "Wanderweg zur Steinbrücke und den Ruinen in der Schlucht"
+        "background": "Brücke und Ruinen folgen beiden Seiten der Schlucht. Betrachten Sie den Bogen von festem Untergrund und sparen Sie Wasser und Kraft für den Aufstieg."
       },
       "fr": {
         "name": "Ruines du monastère de Katholiko",
         "visit": "Descendez depuis Gouverneto pour voir le pont de pierre et les ruines de part et d’autre du ravin. Emportez de l’eau et gardez des forces pour la remontée.",
-        "background": "Le pont et les ruines épousent les flancs du ravin. Observez l’arche depuis un sol stable et gardez eau et forces pour la remontée.",
-        "tip": "En voiture, rejoignez le monastère de Gouverneto. Partez du début du sentier et comptez le temps de remontée.",
-        "tagline": "Un sentier vers le pont de pierre et les ruines du ravin"
+        "background": "Le pont et les ruines épousent les flancs du ravin. Observez l’arche depuis un sol stable et gardez eau et forces pour la remontée."
       }
     }
   },
@@ -1225,37 +935,27 @@
       "zh": {
         "name": "古阿普特拉遗址",
         "visit": "进遗址后把罗马蓄水池与剧场安排在同一次游览。把拍摄苏达湾的时间放在看完遗迹之后。",
-        "background": "遗址坐落在俯瞰苏达湾的台地，剧场与带拱顶的罗马水池各有独立看点。九月起闭园时段分阶段提早。",
-        "tip": "遗址周二关闭。先在台地上看剧场和蓄水池，再从步道的开阔点辨认苏达湾。",
-        "tagline": "在苏达湾上方看剧场与罗马蓄水池"
+        "background": "遗址坐落在俯瞰苏达湾的台地，剧场与带拱顶的罗马水池各有独立看点。九月起闭园时段分阶段提早。"
       },
       "en": {
         "name": "Ancient Aptera",
         "visit": "See the Roman cisterns and theatre on the same visit. Leave time for views of Souda Bay after exploring the ruins.",
-        "background": "The ruins occupy a plateau above Souda Bay. The theatre and vaulted Roman cisterns are distinct stops. Closing times shorten in stages from September.",
-        "tip": "The site closes on Tuesdays. Start with the theatre and cisterns, then look for Souda Bay from an open stretch of the route.",
-        "tagline": "Theatre and Roman cisterns above Souda Bay"
+        "background": "The ruins occupy a plateau above Souda Bay. The theatre and vaulted Roman cisterns are distinct stops. Closing times shorten in stages from September."
       },
       "el": {
         "name": "Αρχαία Άπτερα",
         "visit": "Δείτε τις ρωμαϊκές δεξαμενές και το θέατρο στην ίδια επίσκεψη. Κρατήστε χρόνο για τη θέα προς τη Σούδα αφού δείτε τα ερείπια.",
-        "background": "Τα ερείπια βρίσκονται σε οροπέδιο πάνω από τη Σούδα. Το θέατρο και οι θολωτές ρωμαϊκές δεξαμενές είναι χωριστές στάσεις. Από τον Σεπτέμβριο η λήξη επισπεύδεται σταδιακά.",
-        "tip": "Ο χώρος κλείνει την Τρίτη. Ξεκινήστε από το θέατρο και τις δεξαμενές και δείτε τη Σούδα από ανοιχτό σημείο.",
-        "tagline": "Θέατρο και ρωμαϊκές δεξαμενές πάνω από τη Σούδα"
+        "background": "Τα ερείπια βρίσκονται σε οροπέδιο πάνω από τη Σούδα. Το θέατρο και οι θολωτές ρωμαϊκές δεξαμενές είναι χωριστές στάσεις. Από τον Σεπτέμβριο η λήξη επισπεύδεται σταδιακά."
       },
       "de": {
         "name": "Antikes Aptera",
         "visit": "Sehen Sie römische Zisternen und Theater bei einem Rundgang. Planen Sie anschließend Zeit für den Blick auf die Souda-Bucht ein.",
-        "background": "Die Ruinen liegen auf einer Hochebene über der Souda-Bucht. Theater und gewölbte Zisternen sind eigene Stationen. Ab September schließt die Anlage schrittweise früher.",
-        "tip": "Dienstags geschlossen. Beginnen Sie mit Theater und Zisternen und blicken Sie von einer freien Wegstelle auf die Souda-Bucht.",
-        "tagline": "Theater und römische Zisternen oberhalb der Souda-Bucht"
+        "background": "Die Ruinen liegen auf einer Hochebene über der Souda-Bucht. Theater und gewölbte Zisternen sind eigene Stationen. Ab September schließt die Anlage schrittweise früher."
       },
       "fr": {
         "name": "Site antique d’Aptera",
         "visit": "Réunissez les citernes romaines et le théâtre dans la même visite. Gardez un moment pour admirer la baie de Souda après les vestiges.",
-        "background": "Les ruines s’étendent sur un plateau au-dessus de Souda. Théâtre et citernes romaines voûtées méritent chacun un arrêt. Dès septembre, la fermeture est progressivement avancée.",
-        "tip": "Le site ferme le mardi. Commencez par le théâtre et les citernes, puis cherchez la baie de Souda depuis un passage dégagé.",
-        "tagline": "Théâtre et citernes romaines sur les hauteurs de Souda"
+        "background": "Les ruines s’étendent sur un plateau au-dessus de Souda. Théâtre et citernes romaines voûtées méritent chacun un arrêt. Dès septembre, la fermeture est progressivement avancée."
       }
     }
   },
@@ -1267,37 +967,27 @@
       "zh": {
         "name": "克里特植物园",
         "visit": "顺坡走进花园，经过果树和香草种植区时停下来读标牌。把上坡返程和休息时间一起算进去。",
-        "background": "园路顺山坡布置，果树和香草区都有不同的观察重点。下午到访请从园方最后入场时间倒推车程。",
-        "tip": "园路有上下坡，留出完整往返的时间。下午到访，按园方公布的最后入场时间倒推车程。",
-        "tagline": "沿山坡步道辨认果树和香草"
+        "background": "园路顺山坡布置，果树和香草区都有不同的观察重点。下午到访请从园方最后入场时间倒推车程。"
       },
       "en": {
         "name": "Botanical Park and Gardens of Crete",
         "visit": "Follow the paths downhill and pause at the labels among the fruit trees and herbs. Allow time and energy for the climb back.",
-        "background": "The hillside paths lead through different fruit tree and herb plantings. For an afternoon visit, work backward from the garden’s last admission time.",
-        "tip": "The garden paths climb and descend, so allow time for the whole loop. For afternoon visits, work back from the published last entry.",
-        "tagline": "Fruit trees and herbs on hillside paths"
+        "background": "The hillside paths lead through different fruit tree and herb plantings. For an afternoon visit, work backward from the garden’s last admission time."
       },
       "el": {
         "name": "Βοτανικό Πάρκο και Κήποι Κρήτης",
         "visit": "Ακολουθήστε την κατηφόρα και σταματήστε στις πινακίδες με τα οπωροφόρα και τα αρωματικά φυτά. Υπολογίστε χρόνο για στάσεις και την ανηφορική επιστροφή.",
-        "background": "Τα μονοπάτια στην πλαγιά περνούν από οπωροφόρα και αρωματικά φυτά. Για απογευματινή επίσκεψη υπολογίστε τη διαδρομή από την ώρα τελευταίας εισόδου.",
-        "tip": "Τα μονοπάτια έχουν ανηφόρες και κατηφόρες. Υπολογίστε όλο τον γύρο και οργανώστε την απογευματινή άφιξη από την τελευταία είσοδο.",
-        "tagline": "Οπωροφόρα και βότανα στα μονοπάτια της πλαγιάς"
+        "background": "Τα μονοπάτια στην πλαγιά περνούν από οπωροφόρα και αρωματικά φυτά. Για απογευματινή επίσκεψη υπολογίστε τη διαδρομή από την ώρα τελευταίας εισόδου."
       },
       "de": {
         "name": "Botanischer Park und Gärten Kretas",
         "visit": "Folgen Sie den Wegen bergab und lesen Sie die Schilder bei Obstbäumen und Kräutern. Rechnen Sie Pausen und den Rückanstieg ein.",
-        "background": "Die Hangwege führen an Obstbäumen und Kräutern vorbei. Rechnen Sie für einen Nachmittagsbesuch vom letzten Einlass zurück.",
-        "tip": "Die Gartenwege führen bergauf und bergab. Planen Sie die ganze Runde und richten Sie die Nachmittagsankunft nach dem letzten Einlass.",
-        "tagline": "Obstbäume und Kräuter an den Hangwegen"
+        "background": "Die Hangwege führen an Obstbäumen und Kräutern vorbei. Rechnen Sie für einen Nachmittagsbesuch vom letzten Einlass zurück."
       },
       "fr": {
         "name": "Parc et jardins botaniques de Crète",
         "visit": "Descendez dans le jardin et lisez les panneaux près des fruitiers et des plantes aromatiques. Gardez du temps pour les pauses et la remontée.",
-        "background": "Les chemins en pente traversent des plantations de fruitiers et de plantes aromatiques. L’après-midi, calculez le trajet à partir de la dernière admission.",
-        "tip": "Les sentiers montent et descendent. Comptez la boucle entière et calculez l’arrivée d’après la dernière admission publiée.",
-        "tagline": "Fruitiers et aromates le long des sentiers en pente"
+        "background": "Les chemins en pente traversent des plantations de fruitiers et de plantes aromatiques. L’après-midi, calculez le trajet à partir de la dernière admission."
       }
     }
   },
@@ -1309,37 +999,27 @@
       "zh": {
         "name": "塞里索村",
         "visit": "穿过峡谷进村后，把车停好再走到村中心。留一点时间看村庄如何坐落在山谷里，再找一家小馆用餐。",
-        "background": "峡谷公路与村内步行是两段体验。想拍村屋就进村停车步行，峡谷公路的弯道留给车辆通行。",
-        "tip": "把峡谷公路当作车程，把进村后的街巷当作步行段。停车后再取相机，别在公路弯角停留。",
-        "tagline": "穿过峡谷后停进山谷里的村庄"
+        "background": "峡谷公路与村内步行是两段体验。想拍村屋就进村停车步行，峡谷公路的弯道留给车辆通行。"
       },
       "en": {
         "name": "Theriso Village",
         "visit": "After driving through the gorge, park and walk into the village centre. Take in the setting in the valley before sitting down for a meal.",
-        "background": "The gorge drive and village walk are separate experiences. Park in the village for photos and keep bends in the gorge road clear.",
-        "tip": "Treat the gorge road as the drive and the village lanes as the walk. Park before taking photos and keep the road bends clear.",
-        "tagline": "A village stop after a gorge drive"
+        "background": "The gorge drive and village walk are separate experiences. Park in the village for photos and keep bends in the gorge road clear."
       },
       "el": {
         "name": "Θέρισο",
         "visit": "Αφού περάσετε το φαράγγι, σταθμεύστε και περπατήστε στο κέντρο του χωριού. Δείτε πρώτα πώς απλώνεται στην κοιλάδα και έπειτα καθίστε για φαγητό.",
-        "background": "Η διαδρομή στο φαράγγι και η βόλτα στο χωριό είναι χωριστές εμπειρίες. Σταθμεύστε στο χωριό για φωτογραφίες και αφήστε ελεύθερες τις στροφές.",
-        "tip": "Κάντε τη διαδρομή του φαραγγιού με όχημα και περπατήστε στα στενά του χωριού. Σταθμεύστε πριν φωτογραφίσετε και αφήστε ελεύθερες τις στροφές.",
-        "tagline": "Στάση στο χωριό μετά τη διαδρομή στο φαράγγι"
+        "background": "Η διαδρομή στο φαράγγι και η βόλτα στο χωριό είναι χωριστές εμπειρίες. Σταθμεύστε στο χωριό για φωτογραφίες και αφήστε ελεύθερες τις στροφές."
       },
       "de": {
         "name": "Dorf Theriso",
         "visit": "Parken Sie nach der Fahrt durch die Schlucht und gehen Sie ins Dorfzentrum. Schauen Sie sich die Lage im Tal an, bevor Sie einkehren.",
-        "background": "Schluchtfahrt und Dorfspaziergang sind zwei Teile des Ausflugs. Parken Sie für Fotos im Dorf und halten Sie die Straßenkurven frei.",
-        "tip": "Fahren Sie durch die Schlucht und erkunden Sie die Dorfgassen zu Fuß. Parken Sie vor dem Fotografieren und halten Sie Kurven frei.",
-        "tagline": "Ein Dorfstopp nach der Fahrt durch die Schlucht"
+        "background": "Schluchtfahrt und Dorfspaziergang sind zwei Teile des Ausflugs. Parken Sie für Fotos im Dorf und halten Sie die Straßenkurven frei."
       },
       "fr": {
         "name": "Village de Theriso",
         "visit": "Après les gorges, garez-vous et gagnez le centre à pied. Prenez le temps de voir comment le village s’inscrit dans la vallée avant de vous attabler.",
-        "background": "La route des gorges et la promenade dans le village sont deux étapes. Garez-vous au village pour les photos et laissez les virages libres.",
-        "tip": "Traversez les gorges en voiture et parcourez le village à pied. Garez-vous pour les photos et laissez les virages libres.",
-        "tagline": "Une halte au village après la route des gorges"
+        "background": "La route des gorges et la promenade dans le village sont deux étapes. Garez-vous au village pour les photos et laissez les virages libres."
       }
     }
   },
@@ -1351,37 +1031,27 @@
       "zh": {
         "name": "苏达湾战争公墓",
         "visit": "沿墓园步道慢走，读一读墓碑和纪念设施上的文字。把这里安排为安静的纪念停留。",
-        "background": "墓园靠近苏达湾，成列墓碑与平整步道构成纪念空间。从马夫里达基街找英联邦战争墓地委员会的标识。",
-        "tip": "从马夫里达基街找战争墓地委员会标志。进园沿步道走，把墓碑与纪念区留作安静停留。",
-        "tagline": "在苏达湾岸边安静走过纪念墓园"
+        "background": "墓园靠近苏达湾，成列墓碑与平整步道构成纪念空间。从马夫里达基街找英联邦战争墓地委员会的标识。"
       },
       "en": {
         "name": "Souda Bay War Cemetery",
         "visit": "Walk quietly along the cemetery paths and take time to read the headstones and memorial inscriptions.",
-        "background": "Rows of headstones and level paths shape this memorial near Souda Bay. Look for the Commonwealth War Graves Commission sign off Mavridaki Street.",
-        "tip": "Look for the war graves sign off Mavridaki Street, then follow the paths and keep the memorial stop quiet.",
-        "tagline": "A quiet memorial walk near Souda Bay"
+        "background": "Rows of headstones and level paths shape this memorial near Souda Bay. Look for the Commonwealth War Graves Commission sign off Mavridaki Street."
       },
       "el": {
         "name": "Συμμαχικό Νεκροταφείο Κόλπου Σούδας",
         "visit": "Περπατήστε ήσυχα στα μονοπάτια του κοιμητηρίου και διαβάστε τις επιγραφές στις ταφόπλακες και τα μνημεία.",
-        "background": "Σειρές επιτύμβιων στηλών και επίπεδα μονοπάτια διαμορφώνουν το μνημείο κοντά στη Σούδα. Αναζητήστε την πινακίδα της Επιτροπής από την οδό Μαυριδάκη.",
-        "tip": "Αναζητήστε την πινακίδα από τη Μαυριδάκη, ακολουθήστε τα μονοπάτια και κρατήστε ήσυχη τη στάση στα μνημεία.",
-        "tagline": "Ήσυχος περίπατος μνήμης κοντά στη Σούδα"
+        "background": "Σειρές επιτύμβιων στηλών και επίπεδα μονοπάτια διαμορφώνουν το μνημείο κοντά στη Σούδα. Αναζητήστε την πινακίδα της Επιτροπής από την οδό Μαυριδάκη."
       },
       "de": {
         "name": "Kriegsfriedhof an der Souda-Bucht",
         "visit": "Gehen Sie ruhig über die Friedhofswege und nehmen Sie sich Zeit für die Inschriften auf Grabsteinen und Denkmälern.",
-        "background": "Reihen von Grabsteinen und ebene Wege prägen die Gedenkstätte an der Souda-Bucht. Achten Sie ab der Mavridaki-Straße auf das Schild der Commonwealth War Graves Commission.",
-        "tip": "Suchen Sie das Friedhofsschild ab der Mavridaki-Straße. Folgen Sie den Wegen und bleiben Sie an den Gedenkstellen leise.",
-        "tagline": "Stiller Gedenkspaziergang an der Souda-Bucht"
+        "background": "Reihen von Grabsteinen und ebene Wege prägen die Gedenkstätte an der Souda-Bucht. Achten Sie ab der Mavridaki-Straße auf das Schild der Commonwealth War Graves Commission."
       },
       "fr": {
         "name": "Cimetière militaire de la baie de Souda",
         "visit": "Marchez en silence dans les allées et prenez le temps de lire les stèles et les inscriptions commémoratives.",
-        "background": "Des rangées de stèles et des allées planes structurent le mémorial près de Souda. Repérez le panneau de la Commission depuis la rue Mavridaki.",
-        "tip": "Repérez le panneau depuis la rue Mavridaki, suivez les allées et restez silencieux près des monuments.",
-        "tagline": "Une promenade de mémoire au bord de Souda"
+        "background": "Des rangées de stèles et des allées planes structurent le mémorial près de Souda. Repérez le panneau de la Commission depuis la rue Mavridaki."
       }
     }
   }
